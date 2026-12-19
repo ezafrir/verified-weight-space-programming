@@ -1,0 +1,11 @@
+{
+  "device": "cpu",
+  "wall_seconds": 0.30333649700014576,
+  "peak_rss_mib": 34.30859375,
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "api_calls": 0,
+  "api_cost_usd": 0,
+  "gpu_hours": 0,
+  "rss_platform": "Linux"
+}

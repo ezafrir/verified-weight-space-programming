@@ -1,0 +1,7 @@
+study,model,requests,input_tokens,output_tokens,estimated_usd,cumulative_response_seconds
+model,claude-opus-5-5,50,204272,53294,1.882968,488.536
+model,gpt-6.2-astra,57,224158,24249,3.193306,686.6501
+model,gpt-6.2-sol,58,230131,81738,1.388155,1524.6422
+feedback,gpt-6.2-astra,12,74313,11747,1.212938,312.4093
+feedback,gpt-6.2-sol,8,49552,29779,0.42166,457.939
+budget,gpt-6.2-astra,18,108198,29410,2.258272,655.2379

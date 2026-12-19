@@ -1,0 +1,362 @@
+{
+  "03891b51ec8c3683bd08cdd0991956024fd19ec498dd85679887567ceded3bdb": {
+    "request": {
+      "model": "gpt-6.2-sol",
+      "case": "net_019",
+      "repeat": 0,
+      "arm": "feedback",
+      "network": "160d24f721e169fb7d1c3b81e58ccd3c212bc815df513106a4fecda06ac597c9",
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "",
+      "error": "incomplete_or_refused",
+      "seconds": 62.77967179099869,
+      "usd_or_reserved": 0.056676,
+      "input_tokens": 6287,
+      "output_tokens": 4096
+    }
+  },
+  "0b7b16f4c5130676609dba351a61f041d93795b8153df308c6514aed9f465bee": {
+    "request": {
+      "model": "gpt-6.2-sol",
+      "case": "net_010",
+      "repeat": 0,
+      "arm": "control",
+      "network": "57cb33df69d3c650477fd48747850a1aaff81bf4b694b3fe1d52ab3441707dd3",
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\n  \"patch\": [\n    {\"tensor\":\"2.weight\",\"index\":[2,20],\"old\":-2.962101697921753,\"new\":-0.8},\n    {\"tensor\":\"2.weight\",\"index\":[8,7],\"old\":3.5621724128723145,\"new\":10.0}\n  ]\n}",
+      "error": "",
+      "seconds": 50.10669906900148,
+      "usd_or_reserved": 0.048394,
+      "input_tokens": 6126,
+      "output_tokens": 3308
+    }
+  },
+  "1ae53894dc906b993c51c00389cd46d6a4ecefd77fc82e0cd11bdf5621ab0597": {
+    "request": {
+      "model": "gpt-6.2-sol",
+      "case": "net_019",
+      "repeat": 0,
+      "arm": "control",
+      "network": "160d24f721e169fb7d1c3b81e58ccd3c212bc815df513106a4fecda06ac597c9",
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"patch\":[{\"tensor\":\"0.bias\",\"index\":[16],\"old\":-2.534710168838501,\"new\":-5.5},{\"tensor\":\"2.weight\",\"index\":[8,28],\"old\":-2.3931663036346436,\"new\":3.5}]}",
+      "error": "",
+      "seconds": 49.73067263000121,
+      "usd_or_reserved": 0.048026,
+      "input_tokens": 6107,
+      "output_tokens": 3276
+    }
+  },
+  "246564c9f9406b5d45a3c70a566f78ef50128d5793b1a38f68f2c77ba4bda5bd": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "case": "net_008",
+      "repeat": 0,
+      "arm": "control",
+      "network": "32ea83dbd8b35415a14b49219b4ece64a6e9b28556757d333a096667fbf3a681",
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"patch\":[{\"tensor\":\"2.weight\",\"index\":[2,12],\"old\":-2.6819393634796143,\"new\":2.7},{\"tensor\":\"2.bias\",\"index\":[2],\"old\":-0.5455480813980103,\"new\":1.5}]}",
+      "error": "",
+      "seconds": 25.043743041998823,
+      "usd_or_reserved": 0.100374,
+      "input_tokens": 6090,
+      "output_tokens": 987
+    }
+  },
+  "2debadec2fa016f11aff57d1cdf98358469b8034691556576fa593662551a881": {
+    "request": {
+      "model": "gpt-6.2-sol",
+      "case": "net_007",
+      "repeat": 0,
+      "arm": "feedback",
+      "network": "81c485bf85bc4823fa2bead72af66e1783620a2449b5e72c0ca7c18e46725db6",
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"patch\":[{\"tensor\":\"0.weight\",\"index\":[9,0],\"old\":0.13139033317565918,\"new\":1.8813903331756592},{\"tensor\":\"0.weight\",\"index\":[9,3],\"old\":0.19936756789684296,\"new\":1.949367567896843}]}",
+      "error": "",
+      "seconds": 61.982124038999245,
+      "usd_or_reserved": 0.054341,
+      "input_tokens": 6281,
+      "output_tokens": 3864
+    }
+  },
+  "33bf10b8138909ca50c74e58757b3c63b43758846c0f798b84395c8c27f2766c": {
+    "request": {
+      "model": "gpt-6.2-sol",
+      "case": "net_007",
+      "repeat": 0,
+      "arm": "control",
+      "network": "81c485bf85bc4823fa2bead72af66e1783620a2449b5e72c0ca7c18e46725db6",
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"patch\":[{\"tensor\":\"2.weight\",\"index\":[2,8],\"old\":1.9056488275527954,\"new\":3.35}]}",
+      "error": "",
+      "seconds": 53.37767444199926,
+      "usd_or_reserved": 0.048484,
+      "input_tokens": 6102,
+      "output_tokens": 3323
+    }
+  },
+  "51ae045b7d9db688fceb80ebfe395f8569273416d35dabf614fde6ccac253f8a": {
+    "request": {
+      "model": "gpt-6.2-sol",
+      "case": "net_005",
+      "repeat": 0,
+      "arm": "feedback",
+      "network": "5beba6785aa6fe1877f773ca371e783c8075124c2800068bc085f3d6360f2d0d",
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "",
+      "error": "incomplete_or_refused",
+      "seconds": 62.545808456001396,
+      "usd_or_reserved": 0.056611,
+      "input_tokens": 6261,
+      "output_tokens": 4096
+    }
+  },
+  "70888bc0a7ec99a866c164b05578381027b0d28d5e2997ca987facd307e9eed3": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "case": "net_017",
+      "repeat": 0,
+      "arm": "control",
+      "network": "e4eca1936b287681e8e605dafc2005aa92bc771948c0703155f5c521457080fa",
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"patch\":[{\"tensor\":\"2.weight\",\"index\":[2,30],\"old\":0.3574899435043335,\"new\":5.0},{\"tensor\":\"2.weight\",\"index\":[8,23],\"old\":-1.1579400300979614,\"new\":18.0}]}",
+      "error": "",
+      "seconds": 27.06471625699851,
+      "usd_or_reserved": 0.100564,
+      "input_tokens": 6121,
+      "output_tokens": 984
+    }
+  },
+  "73b62e56ada70f3b84f0dcd15e2e425295b80d09913877a24e15a67a4f79d865": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "case": "net_010",
+      "repeat": 0,
+      "arm": "control",
+      "network": "57cb33df69d3c650477fd48747850a1aaff81bf4b694b3fe1d52ab3441707dd3",
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"patch\":[{\"tensor\":\"2.weight\",\"index\":[2,20],\"old\":-2.962101697921753,\"new\":12.0},{\"tensor\":\"2.weight\",\"index\":[8,31],\"old\":-1.3703337907791138,\"new\":10.0}]}",
+      "error": "",
+      "seconds": 31.00632115299959,
+      "usd_or_reserved": 0.110284,
+      "input_tokens": 6117,
+      "output_tokens": 1228
+    }
+  },
+  "7e769e918c20a00c8fa3ca917431f7eb4cffeb6dd6a6c211382e9057718d10b5": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "case": "net_010",
+      "repeat": 0,
+      "arm": "feedback",
+      "network": "57cb33df69d3c650477fd48747850a1aaff81bf4b694b3fe1d52ab3441707dd3",
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"patch\":[{\"tensor\":\"2.weight\",\"index\":[4,0],\"old\":-4.948720455169678,\"new\":24.0},{\"tensor\":\"2.weight\",\"index\":[2,24],\"old\":-5.972017765045166,\"new\":24.0}]}",
+      "error": "",
+      "seconds": 24.982889439001156,
+      "usd_or_reserved": 0.102244,
+      "input_tokens": 6297,
+      "output_tokens": 982
+    }
+  },
+  "818c3fa5d3ce94152040f40585c9429f0d354165eb73818d74d0b48e5301b5e2": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "case": "net_005",
+      "repeat": 0,
+      "arm": "control",
+      "network": "5beba6785aa6fe1877f773ca371e783c8075124c2800068bc085f3d6360f2d0d",
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"patch\":[{\"tensor\":\"0.bias\",\"index\":[23],\"old\":0.10751428455114365,\"new\":-2.5},{\"tensor\":\"2.weight\",\"index\":[2,23],\"old\":0.2809014916419983,\"new\":10.0}]}",
+      "error": "",
+      "seconds": 36.93086395500359,
+      "usd_or_reserved": 0.118094,
+      "input_tokens": 6082,
+      "output_tokens": 1432
+    }
+  },
+  "831cae6b6a878b44d253f67aa4b65b52a1f10766e84c33dba8da813dd167325d": {
+    "request": {
+      "model": "gpt-6.2-sol",
+      "case": "net_010",
+      "repeat": 0,
+      "arm": "feedback",
+      "network": "57cb33df69d3c650477fd48747850a1aaff81bf4b694b3fe1d52ab3441707dd3",
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\n  \"patch\": [\n    {\"tensor\":\"0.bias\",\"index\":[20],\"old\":-2.7293331623077393,\"new\":-4.3},\n    {\"tensor\":\"0.weight\",\"index\":[13,7],\"old\":-0.620393693447113,\"new\":2.95}\n  ]\n}",
+      "error": "",
+      "seconds": 58.74384388799808,
+      "usd_or_reserved": 0.052964,
+      "input_tokens": 6306,
+      "output_tokens": 3720
+    }
+  },
+  "847f09c4a4908c9bd416323b1c0060b66657a5e1970ce7ad76a59121723cf15c": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "case": "net_007",
+      "repeat": 0,
+      "arm": "control",
+      "network": "81c485bf85bc4823fa2bead72af66e1783620a2449b5e72c0ca7c18e46725db6",
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"patch\":[{\"tensor\":\"0.bias\",\"index\":[19],\"old\":0.06846906989812851,\"new\":-2.25},{\"tensor\":\"2.weight\",\"index\":[2,19],\"old\":-1.152012825012207,\"new\":16.0}]}",
+      "error": "",
+      "seconds": 13.16614394499993,
+      "usd_or_reserved": 0.080524,
+      "input_tokens": 6101,
+      "output_tokens": 488
+    }
+  },
+  "9ace6cb38eaefc6e71adb13dd50a4e037a6bab922b0cb3345c3fd4879ce14cd7": {
+    "request": {
+      "model": "gpt-6.2-sol",
+      "case": "net_005",
+      "repeat": 0,
+      "arm": "control",
+      "network": "5beba6785aa6fe1877f773ca371e783c8075124c2800068bc085f3d6360f2d0d",
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "",
+      "error": "incomplete_or_refused",
+      "seconds": 58.67247452900119,
+      "usd_or_reserved": 0.056164,
+      "input_tokens": 6082,
+      "output_tokens": 4096
+    }
+  },
+  "bcf02074715ddf7e288ba734d92e5d5d93125e439338396849a86f7378848fc9": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "case": "net_017",
+      "repeat": 0,
+      "arm": "feedback",
+      "network": "e4eca1936b287681e8e605dafc2005aa92bc771948c0703155f5c521457080fa",
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"patch\":[{\"tensor\":\"2.weight\",\"index\":[4,9],\"old\":1.772639513015747,\"new\":-2.0},{\"tensor\":\"2.weight\",\"index\":[8,23],\"old\":-1.1579400300979614,\"new\":2.5}]}",
+      "error": "",
+      "seconds": 40.197816973000954,
+      "usd_or_reserved": 0.120364,
+      "input_tokens": 6301,
+      "output_tokens": 1434
+    }
+  },
+  "c28eacb2bfaa14d97179aea49d022b6d9bf071171aeed3ee11aa42bc810eb83e": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "case": "net_019",
+      "repeat": 0,
+      "arm": "feedback",
+      "network": "160d24f721e169fb7d1c3b81e58ccd3c212bc815df513106a4fecda06ac597c9",
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"patch\":[{\"tensor\":\"2.weight\",\"index\":[2,16],\"old\":-3.3658456802368164,\"new\":5.5},{\"tensor\":\"2.weight\",\"index\":[8,28],\"old\":-2.3931663036346436,\"new\":8.0}]}",
+      "error": "",
+      "seconds": 21.87611310900138,
+      "usd_or_reserved": 0.097664,
+      "input_tokens": 6287,
+      "output_tokens": 870
+    }
+  },
+  "cd9956f5a1f7929860747d2c6916f49d5796032b7daa5bbac72e296e0e0651eb": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "case": "net_005",
+      "repeat": 0,
+      "arm": "feedback",
+      "network": "5beba6785aa6fe1877f773ca371e783c8075124c2800068bc085f3d6360f2d0d",
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"patch\":[{\"tensor\":\"2.weight\",\"index\":[6,9],\"old\":-3.581935167312622,\"new\":3.5},{\"tensor\":\"2.weight\",\"index\":[2,9],\"old\":-2.6832289695739746,\"new\":3.5}]}",
+      "error": "",
+      "seconds": 21.071362889997545,
+      "usd_or_reserved": 0.092484,
+      "input_tokens": 6261,
+      "output_tokens": 747
+    }
+  },
+  "f0cac6d0947c1468d181408d290badd0982a14d0e2858c47eb73c795f449572f": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "case": "net_008",
+      "repeat": 0,
+      "arm": "feedback",
+      "network": "32ea83dbd8b35415a14b49219b4ece64a6e9b28556757d333a096667fbf3a681",
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"patch\":[{\"tensor\":\"0.bias\",\"index\":[12],\"old\":-2.4199442863464355,\"new\":-10.0}]}",
+      "error": "",
+      "seconds": 27.484972490001383,
+      "usd_or_reserved": 0.101164,
+      "input_tokens": 6269,
+      "output_tokens": 962
+    }
+  },
+  "f2d4b464f06c8ff28eb6d30d9ca8a32b342e816ea53939c08afc2274d9dd3539": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "case": "net_019",
+      "repeat": 0,
+      "arm": "control",
+      "network": "160d24f721e169fb7d1c3b81e58ccd3c212bc815df513106a4fecda06ac597c9",
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"patch\":[{\"tensor\":\"2.weight\",\"index\":[2,16],\"old\":-3.3658456802368164,\"new\":16.0},{\"tensor\":\"2.weight\",\"index\":[8,28],\"old\":-2.3931663036346436,\"new\":24.0}]}",
+      "error": "",
+      "seconds": 18.974076108999725,
+      "usd_or_reserved": 0.090664,
+      "input_tokens": 6107,
+      "output_tokens": 740
+    }
+  },
+  "f82df88abad897d8a3fd64c418a3ecd52cb009a0d12c99c914a6388cd27b94aa": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "case": "net_007",
+      "repeat": 0,
+      "arm": "feedback",
+      "network": "81c485bf85bc4823fa2bead72af66e1783620a2449b5e72c0ca7c18e46725db6",
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"patch\":[{\"tensor\":\"0.weight\",\"index\":[24,0],\"old\":1.896324634552002,\"new\":-3.0},{\"tensor\":\"0.weight\",\"index\":[24,1],\"old\":1.9951850175857544,\"new\":-3.0}]}",
+      "error": "",
+      "seconds": 24.610320173998844,
+      "usd_or_reserved": 0.098514,
+      "input_tokens": 6280,
+      "output_tokens": 893
+    }
+  }
+}

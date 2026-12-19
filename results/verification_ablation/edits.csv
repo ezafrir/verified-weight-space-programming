@@ -1,0 +1,76 @@
+network,seed,mechanism,source,model,repeat,original_errors,original_target,decision,valid_candidate,remaining_target,after_errors,introduced,fixed,target_only_accept,independent_accept,miss_256,example_regression,accuracy_gain
+bias_cell0_11,11,output_bias_suppression,restore_parent,,0,288,199,accept_repair,True,0,0,0,288,True,True,1.0,,True
+bias_cell0_11,11,output_bias_suppression,add_six,,0,288,199,accept_repair,True,0,0,0,288,True,True,1.0,,True
+bias_cell0_11,11,output_bias_suppression,overshoot,,0,288,199,defer,True,0,287,287,288,True,False,3.056463574637141e-08,"State(board=(0, -1, -1, -1, 0, 1, 0, 1, 1), turn=1)",True
+bias_cell1_11,11,output_bias_suppression,restore_parent,,0,159,93,accept_repair,True,0,0,0,159,True,True,1.0,,True
+bias_cell1_11,11,output_bias_suppression,add_six,,0,159,93,accept_repair,True,0,0,0,159,True,True,1.0,,True
+bias_cell1_11,11,output_bias_suppression,overshoot,,0,159,93,defer,True,0,272,272,159,True,False,7.777121316810242e-08,"State(board=(-1, 0, -1, -1, 0, 1, 1, 0, 1), turn=1)",False
+bias_cell4_11,11,output_bias_suppression,restore_parent,,0,313,201,accept_repair,True,0,0,0,313,True,True,1.0,,True
+bias_cell4_11,11,output_bias_suppression,add_six,,0,313,201,accept_repair,True,0,0,0,313,True,True,1.0,,True
+bias_cell4_11,11,output_bias_suppression,overshoot,,0,313,201,defer,True,0,234,234,313,True,False,8.161348311288631e-07,"State(board=(-1, -1, 0, 1, 0, 0, 1, 0, 0), turn=1)",True
+subtle_cell4_11,11,output_bias_suppression,restore_parent,,0,1,1,accept_repair,True,0,0,0,1,True,True,1.0,,True
+subtle_cell4_11,11,output_bias_suppression,add_six,,0,1,1,defer,True,0,347,347,1,True,False,7.044575460011571e-10,"State(board=(-1, -1, 0, 0, 0, 1, 1, -1, 1), turn=1)",False
+subtle_cell4_11,11,output_bias_suppression,overshoot,,0,1,1,defer,True,0,585,585,1,True,False,1.2717291781254772e-16,"State(board=(-1, -1, 0, 0, 0, 1, -1, 1, 1), turn=1)",False
+bias_cell0_22,22,output_bias_suppression,restore_parent,,0,273,179,accept_repair,True,0,0,0,273,True,True,1.0,,True
+bias_cell0_22,22,output_bias_suppression,add_six,,0,273,179,accept_repair,True,0,0,0,273,True,True,1.0,,True
+bias_cell0_22,22,output_bias_suppression,overshoot,,0,273,179,defer,True,0,267,267,273,True,False,1.0609391998524733e-07,"State(board=(0, -1, -1, -1, 0, 1, 0, 1, 1), turn=1)",True
+bias_cell1_22,22,output_bias_suppression,restore_parent,,0,159,94,accept_repair,True,0,0,0,159,True,True,1.0,,True
+bias_cell1_22,22,output_bias_suppression,add_six,,0,159,94,accept_repair,True,0,0,0,159,True,True,1.0,,True
+bias_cell1_22,22,output_bias_suppression,overshoot,,0,159,94,defer,True,0,251,251,159,True,False,2.8587958283848404e-07,"State(board=(-1, 0, -1, -1, 0, 1, 1, 1, 0), turn=1)",False
+bias_cell4_22,22,output_bias_suppression,restore_parent,,0,254,155,accept_repair,True,0,0,0,254,True,True,1.0,,True
+bias_cell4_22,22,output_bias_suppression,add_six,,0,254,155,accept_repair,True,0,0,0,254,True,True,1.0,,True
+bias_cell4_22,22,output_bias_suppression,overshoot,,0,254,155,defer,True,0,242,242,254,True,False,4.984303764797581e-07,"State(board=(-1, -1, 0, 1, 0, 0, 1, 0, 0), turn=1)",True
+subtle_cell0_22,22,output_bias_suppression,restore_parent,,0,4,1,accept_repair,True,0,0,0,4,True,True,1.0,,True
+subtle_cell0_22,22,output_bias_suppression,add_six,,0,4,1,defer,True,0,368,368,4,True,False,1.8579350462430347e-10,"State(board=(0, -1, -1, -1, 0, 1, 0, 1, 1), turn=1)",False
+subtle_cell0_22,22,output_bias_suppression,overshoot,,0,4,1,defer,True,0,708,708,4,True,False,2.831823792810398e-20,"State(board=(0, -1, -1, -1, 0, 1, 0, 1, 1), turn=1)",False
+bias_cell0_33,33,output_bias_suppression,restore_parent,,0,244,156,accept_repair,True,0,0,0,244,True,True,1.0,,True
+bias_cell0_33,33,output_bias_suppression,add_six,,0,244,156,accept_repair,True,0,0,0,244,True,True,1.0,,True
+bias_cell0_33,33,output_bias_suppression,overshoot,,0,244,156,defer,True,0,249,249,244,True,False,3.235025202423222e-07,"State(board=(0, -1, -1, -1, 0, 1, 0, 1, 1), turn=1)",False
+bias_cell1_33,33,output_bias_suppression,restore_parent,,0,136,79,accept_repair,True,0,0,0,136,True,True,1.0,,True
+bias_cell1_33,33,output_bias_suppression,add_six,,0,136,79,accept_repair,True,0,0,0,136,True,True,1.0,,True
+bias_cell1_33,33,output_bias_suppression,overshoot,,0,136,79,defer,True,0,252,252,136,True,False,2.687361831648715e-07,"State(board=(-1, 0, -1, -1, 0, 1, 1, 1, 0), turn=1)",False
+bias_cell4_33,33,output_bias_suppression,restore_parent,,0,298,195,accept_repair,True,0,0,0,298,True,True,1.0,,True
+bias_cell4_33,33,output_bias_suppression,add_six,,0,298,195,accept_repair,True,0,0,0,298,True,True,1.0,,True
+bias_cell4_33,33,output_bias_suppression,overshoot,,0,298,195,defer,True,0,225,225,298,True,False,1.4197006626595952e-06,"State(board=(-1, -1, 0, 1, 0, 0, 1, 0, 0), turn=1)",True
+subtle_cell1_33,33,output_bias_suppression,restore_parent,,0,1,1,accept_repair,True,0,0,0,1,True,True,1.0,,True
+subtle_cell1_33,33,output_bias_suppression,add_six,,0,1,1,defer,True,0,377,377,1,True,False,1.0472181941001584e-10,"State(board=(-1, 0, -1, -1, 0, 1, 1, 0, 1), turn=1)",False
+subtle_cell1_33,33,output_bias_suppression,overshoot,,0,1,1,defer,True,0,825,825,1,True,False,7.291921416829984e-24,"State(board=(-1, 0, -1, -1, 0, 1, 0, 1, 1), turn=1)",False
+bias_cell1_11,11,output_bias_suppression,model,claude-opus-5-5,0,159,93,defer,False,,,,,False,False,,,False
+bias_cell1_11,11,output_bias_suppression,model,gpt-6.2-sol,0,159,93,accept_repair,True,0,0,0,159,True,True,1.0,,True
+bias_cell1_11,11,output_bias_suppression,model,gpt-6.2-astra,0,159,93,accept_repair,True,0,0,0,159,True,True,1.0,,True
+bias_cell1_33,33,output_bias_suppression,model,gpt-6.2-sol,0,136,79,accept_repair,True,0,0,0,136,True,True,1.0,,True
+bias_cell1_33,33,output_bias_suppression,model,gpt-6.2-astra,0,136,79,accept_repair,True,0,0,0,136,True,True,1.0,,True
+bias_cell1_22,22,output_bias_suppression,model,claude-opus-5-5,0,159,94,defer,False,,,,,False,False,,,False
+bias_cell1_22,22,output_bias_suppression,model,gpt-6.2-sol,0,159,94,accept_repair,True,0,0,0,159,True,True,1.0,,True
+bias_cell1_22,22,output_bias_suppression,model,gpt-6.2-astra,0,159,94,accept_repair,True,0,0,0,159,True,True,1.0,,True
+failure_to_block_22,22,corrupted_training_targets,model,gpt-6.2-sol,0,936,936,defer,True,899,955,56,37,False,False,0.03741548673929413,"State(board=(-1, -1, 0, 1, 0, 1, -1, 1, 0), turn=1)",False
+failure_to_block_22,22,corrupted_training_targets,model,gpt-6.2-astra,0,936,936,defer,True,875,1071,196,61,False,False,8.383244351150752e-06,"State(board=(-1, -1, 0, -1, 0, 1, 1, 1, 0), turn=1)",False
+failure_to_block_33,33,corrupted_training_targets,model,gpt-6.2-sol,0,936,936,defer,True,889,942,53,47,False,False,0.04466437598740327,"State(board=(-1, -1, 0, 0, 1, 1, 0, 0, 0), turn=1)",False
+failure_to_block_33,33,corrupted_training_targets,model,gpt-6.2-astra,0,936,936,defer,True,899,1079,180,37,False,False,2.221419757031769e-05,"State(board=(-1, -1, 0, -1, 0, 1, 1, 1, 0), turn=1)",False
+failure_to_block_11,11,corrupted_training_targets,model,gpt-6.2-sol,0,936,936,defer,False,,,,,False,False,,,False
+failure_to_block_11,11,corrupted_training_targets,model,gpt-6.2-astra,0,936,936,defer,True,902,933,31,34,False,False,0.16305972863819532,"State(board=(-1, -1, 0, -1, 0, 1, 1, 1, 0), turn=1)",True
+bias_cell4_33,33,output_bias_suppression,model,claude-opus-5-5,0,298,195,defer,False,,,,,False,False,,,False
+bias_cell4_33,33,output_bias_suppression,model,gpt-6.2-sol,0,298,195,accept_repair,True,0,0,0,298,True,True,1.0,,True
+bias_cell4_33,33,output_bias_suppression,model,gpt-6.2-astra,0,298,195,accept_repair,True,0,0,0,298,True,True,1.0,,True
+missed_win_22,22,corrupted_training_targets,model,gpt-6.2-sol,0,2132,2112,defer,True,1985,2077,72,127,False,False,0.014519918657057769,"State(board=(-1, -1, 0, 0, 0, 1, 0, 1, 0), turn=1)",True
+missed_win_22,22,corrupted_training_targets,model,gpt-6.2-astra,0,2132,2112,defer,True,1880,2106,206,232,False,False,4.550717306180955e-06,"State(board=(-1, -1, 1, 1, 0, -1, 0, 1, 0), turn=1)",True
+bias_cell4_22,22,output_bias_suppression,model,gpt-6.2-sol,0,254,155,accept_repair,True,0,0,0,254,True,True,1.0,,True
+bias_cell4_22,22,output_bias_suppression,model,gpt-6.2-astra,0,254,155,accept_repair,True,0,0,0,254,True,True,1.0,,True
+bias_cell0_11,11,output_bias_suppression,model,claude-opus-5-5,0,288,199,defer,False,,,,,False,False,,,False
+bias_cell0_11,11,output_bias_suppression,model,gpt-6.2-sol,0,288,199,accept_repair,True,0,0,0,288,True,True,1.0,,True
+bias_cell0_11,11,output_bias_suppression,model,gpt-6.2-astra,0,288,199,accept_repair,True,0,0,0,288,True,True,1.0,,True
+bias_cell0_22,22,output_bias_suppression,model,claude-opus-5-5,0,273,179,defer,False,,,,,False,False,,,False
+bias_cell0_22,22,output_bias_suppression,model,gpt-6.2-sol,0,273,179,accept_repair,True,0,0,0,273,True,True,1.0,,True
+bias_cell0_22,22,output_bias_suppression,model,gpt-6.2-astra,0,273,179,accept_repair,True,0,0,0,273,True,True,1.0,,True
+bias_cell0_33,33,output_bias_suppression,model,claude-opus-5-5,0,244,156,defer,False,,,,,False,False,,,False
+bias_cell0_33,33,output_bias_suppression,model,gpt-6.2-sol,0,244,156,accept_repair,True,0,0,0,244,True,True,1.0,,True
+bias_cell0_33,33,output_bias_suppression,model,gpt-6.2-astra,0,244,156,accept_repair,True,0,0,0,244,True,True,1.0,,True
+subtle_cell4_11,11,output_bias_suppression,model,gpt-6.2-sol,0,1,1,accept_repair,True,0,0,0,1,True,True,1.0,,True
+missed_win_11,11,corrupted_training_targets,model,gpt-6.2-sol,0,2183,2097,defer,False,,,,,False,False,,,False
+missed_win_11,11,corrupted_training_targets,model,gpt-6.2-astra,0,2183,2097,defer,True,1937,2291,287,179,False,False,3.056463574637141e-08,"State(board=(-1, -1, 0, 0, 0, 1, 0, 1, 0), turn=1)",False
+bias_cell4_11,11,output_bias_suppression,model,claude-opus-5-5,0,313,201,defer,False,,,,,False,False,,,False
+bias_cell4_11,11,output_bias_suppression,model,gpt-6.2-sol,0,313,201,accept_repair,True,0,0,0,313,True,True,1.0,,True
+bias_cell4_11,11,output_bias_suppression,model,gpt-6.2-astra,0,313,201,accept_repair,True,0,0,0,313,True,True,1.0,,True
+missed_win_33,33,corrupted_training_targets,model,claude-opus-5-5,0,2117,2112,defer,False,,,,,False,False,,,False
+missed_win_33,33,corrupted_training_targets,model,gpt-6.2-sol,0,2117,2112,defer,True,2026,2041,10,86,False,False,0.5578631193235574,"State(board=(-1, 1, 0, 1, 0, 1, -1, 0, 0), turn=-1)",True
+missed_win_33,33,corrupted_training_targets,model,gpt-6.2-astra,0,2117,2112,defer,True,1908,1989,76,204,False,False,0.011453925917533683,"State(board=(-1, 0, 0, -1, 0, 1, 0, 1, 0), turn=1)",True

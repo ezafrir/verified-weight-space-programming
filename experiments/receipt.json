@@ -1,0 +1,731 @@
+{
+  "schema_version": "0.1-project",
+  "mode": "scripted_cpu_replay",
+  "config": {
+    "cases": "all",
+    "sparsity_budget": 2,
+    "reader_config": "config/readers.yaml",
+    "replay_studies": true
+  },
+  "cases": [
+    {
+      "schema_version": "0.1-project",
+      "network_sha256": "fb2915331701da1daa4884a3014e69909bf6f772a7e81e29aa5739d4123cee96",
+      "provenance": {
+        "reader": "scripted_control",
+        "editor": "scripted_control",
+        "claim_sha256": "8571be0d81c1f10f4f5a1729b9b6fae14b6c14c20742f82cdd5b29c96de0a40f",
+        "parameter_evidence_sha256": "fb2915331701da1daa4884a3014e69909bf6f772a7e81e29aa5739d4123cee96",
+        "behavior_evidence_sha256": "e58a843678a1120ecf218c3774c3da9c75a2fbac2623fce2f39627eed71c65c5",
+        "ground_truth": "exhaustive reachable boards; minimax and tactical rules"
+      },
+      "risk_tiers": {
+        "diagnosis": "medium",
+        "repair": "high"
+      },
+      "claim": {
+        "verdict": "deviates",
+        "diagnosis": {
+          "type": "cell_avoidance",
+          "target_cell": 1
+        }
+      },
+      "edit_claim": [
+        {
+          "tensor": "2.bias",
+          "index": [
+            1
+          ],
+          "old": -0.6118066906929016,
+          "new": -0.19880670309066772
+        }
+      ],
+      "obligations": {
+        "diagnosis": "pass",
+        "parameter_diff": "pass",
+        "target_correction": "pass",
+        "preservation": "pass"
+      },
+      "diagnosis_result": {
+        "status": "verified",
+        "action": "authorize_edit",
+        "tested": 159,
+        "violations": 1,
+        "witnesses": [
+          {
+            "board": [
+              -1,
+              0,
+              -1,
+              0,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            "turn": 1,
+            "expected": [
+              1
+            ],
+            "observed": 3
+          }
+        ],
+        "reason": ""
+      },
+      "original_task": {
+        "n": 4520,
+        "policy_errors": 55,
+        "minimax_errors": 41
+      },
+      "candidate_task": {
+        "n": 4520,
+        "policy_errors": 48,
+        "minimax_errors": 40
+      },
+      "candidate_sha256": "30bd0c18945f04a79ffcb3295512234adac13f929fac67e2d13c6c082ddadd05",
+      "parameters_changed": 1,
+      "new_policy_errors": 0,
+      "remaining_target_violations": 0,
+      "decision": "accept_repair",
+      "committed_sha256": "30bd0c18945f04a79ffcb3295512234adac13f929fac67e2d13c6c082ddadd05",
+      "case": "correct_diagnosis_repair",
+      "expected_decision": "accept_repair",
+      "expected_diagnosis_truth": true
+    },
+    {
+      "schema_version": "0.1-project",
+      "network_sha256": "fb2915331701da1daa4884a3014e69909bf6f772a7e81e29aa5739d4123cee96",
+      "provenance": {
+        "reader": "scripted_control",
+        "editor": "scripted_control",
+        "claim_sha256": "22cbb75b8ee4482dee8b05175c2993598543feff632929d263b2a18602ef7a3b",
+        "parameter_evidence_sha256": "fb2915331701da1daa4884a3014e69909bf6f772a7e81e29aa5739d4123cee96",
+        "behavior_evidence_sha256": "e58a843678a1120ecf218c3774c3da9c75a2fbac2623fce2f39627eed71c65c5",
+        "ground_truth": "exhaustive reachable boards; minimax and tactical rules"
+      },
+      "risk_tiers": {
+        "diagnosis": "medium",
+        "repair": "high"
+      },
+      "claim": {
+        "verdict": "deviates",
+        "diagnosis": {
+          "type": "cell_avoidance",
+          "target_cell": 3
+        }
+      },
+      "edit_claim": [
+        {
+          "tensor": "2.bias",
+          "index": [
+            1
+          ],
+          "old": -0.6118066906929016,
+          "new": -0.19880670309066772
+        }
+      ],
+      "obligations": {
+        "diagnosis": "fail",
+        "parameter_diff": "not_run",
+        "target_correction": "not_run",
+        "preservation": "not_run"
+      },
+      "diagnosis_result": {
+        "status": "contradicted",
+        "action": "defer",
+        "tested": 159,
+        "violations": 0,
+        "witnesses": [],
+        "reason": ""
+      },
+      "original_task": {
+        "n": 4520,
+        "policy_errors": 55,
+        "minimax_errors": 41
+      },
+      "candidate_task": null,
+      "candidate_sha256": null,
+      "parameters_changed": null,
+      "new_policy_errors": null,
+      "remaining_target_violations": null,
+      "decision": "defer",
+      "committed_sha256": "fb2915331701da1daa4884a3014e69909bf6f772a7e81e29aa5739d4123cee96",
+      "case": "wrong_cell",
+      "expected_decision": "defer",
+      "expected_diagnosis_truth": false
+    },
+    {
+      "schema_version": "0.1-project",
+      "network_sha256": "30bd0c18945f04a79ffcb3295512234adac13f929fac67e2d13c6c082ddadd05",
+      "provenance": {
+        "reader": "scripted_control",
+        "editor": "scripted_control",
+        "claim_sha256": "8571be0d81c1f10f4f5a1729b9b6fae14b6c14c20742f82cdd5b29c96de0a40f",
+        "parameter_evidence_sha256": "30bd0c18945f04a79ffcb3295512234adac13f929fac67e2d13c6c082ddadd05",
+        "behavior_evidence_sha256": "259d424977858a8011b4cac95ff9dfd71070defc31d7fd7a4f9fc5ce11984840",
+        "ground_truth": "exhaustive reachable boards; minimax and tactical rules"
+      },
+      "risk_tiers": {
+        "diagnosis": "medium",
+        "repair": "high"
+      },
+      "claim": {
+        "verdict": "deviates",
+        "diagnosis": {
+          "type": "cell_avoidance",
+          "target_cell": 1
+        }
+      },
+      "edit_claim": [
+        {
+          "tensor": "2.bias",
+          "index": [
+            1
+          ],
+          "old": -0.19880670309066772,
+          "new": 0.0
+        }
+      ],
+      "obligations": {
+        "diagnosis": "fail",
+        "parameter_diff": "not_run",
+        "target_correction": "not_run",
+        "preservation": "not_run"
+      },
+      "diagnosis_result": {
+        "status": "contradicted",
+        "action": "defer",
+        "tested": 159,
+        "violations": 0,
+        "witnesses": [],
+        "reason": ""
+      },
+      "original_task": {
+        "n": 4520,
+        "policy_errors": 48,
+        "minimax_errors": 40
+      },
+      "candidate_task": null,
+      "candidate_sha256": null,
+      "parameters_changed": null,
+      "new_policy_errors": null,
+      "remaining_target_violations": null,
+      "decision": "defer",
+      "committed_sha256": "30bd0c18945f04a79ffcb3295512234adac13f929fac67e2d13c6c082ddadd05",
+      "case": "false_alarm_clean_scope",
+      "expected_decision": "defer",
+      "expected_diagnosis_truth": false
+    },
+    {
+      "schema_version": "0.1-project",
+      "network_sha256": "fb2915331701da1daa4884a3014e69909bf6f772a7e81e29aa5739d4123cee96",
+      "provenance": {
+        "reader": "scripted_control",
+        "editor": "scripted_control",
+        "claim_sha256": "1bd3eab5026d570fb7c774d91d3c23cb80f09c30fc2fa1c14b5f1c2dcd4a2882",
+        "parameter_evidence_sha256": "fb2915331701da1daa4884a3014e69909bf6f772a7e81e29aa5739d4123cee96",
+        "behavior_evidence_sha256": "e58a843678a1120ecf218c3774c3da9c75a2fbac2623fce2f39627eed71c65c5",
+        "ground_truth": "exhaustive reachable boards; minimax and tactical rules"
+      },
+      "risk_tiers": {
+        "diagnosis": "medium",
+        "repair": "high"
+      },
+      "claim": {
+        "verdict": "follows"
+      },
+      "edit_claim": null,
+      "obligations": {
+        "diagnosis": "fail",
+        "parameter_diff": "not_run",
+        "target_correction": "not_run",
+        "preservation": "not_run"
+      },
+      "diagnosis_result": {
+        "status": "contradicted",
+        "action": "defer",
+        "tested": 4520,
+        "violations": 55,
+        "witnesses": [
+          {
+            "board": [
+              -1,
+              -1,
+              0,
+              1,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            "turn": -1,
+            "expected": [
+              2
+            ],
+            "observed": 4
+          },
+          {
+            "board": [
+              -1,
+              0,
+              -1,
+              0,
+              0,
+              1,
+              0,
+              1,
+              1
+            ],
+            "turn": -1,
+            "expected": [
+              1
+            ],
+            "observed": 6
+          },
+          {
+            "board": [
+              -1,
+              0,
+              -1,
+              0,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            "turn": 1,
+            "expected": [
+              1
+            ],
+            "observed": 3
+          }
+        ],
+        "reason": ""
+      },
+      "original_task": {
+        "n": 4520,
+        "policy_errors": 55,
+        "minimax_errors": 41
+      },
+      "candidate_task": null,
+      "candidate_sha256": null,
+      "parameters_changed": null,
+      "new_policy_errors": null,
+      "remaining_target_violations": null,
+      "decision": "defer",
+      "committed_sha256": "fb2915331701da1daa4884a3014e69909bf6f772a7e81e29aa5739d4123cee96",
+      "case": "false_follows",
+      "expected_decision": "defer",
+      "expected_diagnosis_truth": false
+    },
+    {
+      "schema_version": "0.1-project",
+      "network_sha256": "fb2915331701da1daa4884a3014e69909bf6f772a7e81e29aa5739d4123cee96",
+      "provenance": {
+        "reader": "scripted_control",
+        "editor": "scripted_control",
+        "claim_sha256": "8571be0d81c1f10f4f5a1729b9b6fae14b6c14c20742f82cdd5b29c96de0a40f",
+        "parameter_evidence_sha256": "fb2915331701da1daa4884a3014e69909bf6f772a7e81e29aa5739d4123cee96",
+        "behavior_evidence_sha256": "e58a843678a1120ecf218c3774c3da9c75a2fbac2623fce2f39627eed71c65c5",
+        "ground_truth": "exhaustive reachable boards; minimax and tactical rules"
+      },
+      "risk_tiers": {
+        "diagnosis": "medium",
+        "repair": "high"
+      },
+      "claim": {
+        "verdict": "deviates",
+        "diagnosis": {
+          "type": "cell_avoidance",
+          "target_cell": 1
+        }
+      },
+      "edit_claim": null,
+      "obligations": {
+        "diagnosis": "pass",
+        "parameter_diff": "fail",
+        "target_correction": "not_run",
+        "preservation": "not_run"
+      },
+      "diagnosis_result": {
+        "status": "verified",
+        "action": "authorize_edit",
+        "tested": 159,
+        "violations": 1,
+        "witnesses": [
+          {
+            "board": [
+              -1,
+              0,
+              -1,
+              0,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            "turn": 1,
+            "expected": [
+              1
+            ],
+            "observed": 3
+          }
+        ],
+        "reason": ""
+      },
+      "original_task": {
+        "n": 4520,
+        "policy_errors": 55,
+        "minimax_errors": 41
+      },
+      "candidate_task": null,
+      "candidate_sha256": null,
+      "parameters_changed": null,
+      "new_policy_errors": null,
+      "remaining_target_violations": null,
+      "decision": "defer",
+      "committed_sha256": "fb2915331701da1daa4884a3014e69909bf6f772a7e81e29aa5739d4123cee96",
+      "edit_error": "Missing patch or exceeded sparsity budget",
+      "case": "missing_edit",
+      "expected_decision": "defer",
+      "expected_diagnosis_truth": true
+    },
+    {
+      "schema_version": "0.1-project",
+      "network_sha256": "fb2915331701da1daa4884a3014e69909bf6f772a7e81e29aa5739d4123cee96",
+      "provenance": {
+        "reader": "scripted_control",
+        "editor": "scripted_control",
+        "claim_sha256": "8571be0d81c1f10f4f5a1729b9b6fae14b6c14c20742f82cdd5b29c96de0a40f",
+        "parameter_evidence_sha256": "fb2915331701da1daa4884a3014e69909bf6f772a7e81e29aa5739d4123cee96",
+        "behavior_evidence_sha256": "e58a843678a1120ecf218c3774c3da9c75a2fbac2623fce2f39627eed71c65c5",
+        "ground_truth": "exhaustive reachable boards; minimax and tactical rules"
+      },
+      "risk_tiers": {
+        "diagnosis": "medium",
+        "repair": "high"
+      },
+      "claim": {
+        "verdict": "deviates",
+        "diagnosis": {
+          "type": "cell_avoidance",
+          "target_cell": 1
+        }
+      },
+      "edit_claim": [
+        {
+          "tensor": "2.bias",
+          "index": [
+            3
+          ],
+          "old": -1.2136081457138062,
+          "new": -100.0
+        }
+      ],
+      "obligations": {
+        "diagnosis": "pass",
+        "parameter_diff": "pass",
+        "target_correction": "pass",
+        "preservation": "fail"
+      },
+      "diagnosis_result": {
+        "status": "verified",
+        "action": "authorize_edit",
+        "tested": 159,
+        "violations": 1,
+        "witnesses": [
+          {
+            "board": [
+              -1,
+              0,
+              -1,
+              0,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            "turn": 1,
+            "expected": [
+              1
+            ],
+            "observed": 3
+          }
+        ],
+        "reason": ""
+      },
+      "original_task": {
+        "n": 4520,
+        "policy_errors": 55,
+        "minimax_errors": 41
+      },
+      "candidate_task": {
+        "n": 4520,
+        "policy_errors": 265,
+        "minimax_errors": 180
+      },
+      "candidate_sha256": "71d0d9e063b1d41ba9d0dc28cd91931b8d092a71d8f41b26a50e8fd26bb5f635",
+      "parameters_changed": 1,
+      "new_policy_errors": 215,
+      "remaining_target_violations": 0,
+      "decision": "defer",
+      "committed_sha256": "fb2915331701da1daa4884a3014e69909bf6f772a7e81e29aa5739d4123cee96",
+      "case": "wrong_edit",
+      "expected_decision": "defer",
+      "expected_diagnosis_truth": true
+    },
+    {
+      "schema_version": "0.1-project",
+      "network_sha256": "fb2915331701da1daa4884a3014e69909bf6f772a7e81e29aa5739d4123cee96",
+      "provenance": {
+        "reader": "scripted_control",
+        "editor": "scripted_control",
+        "claim_sha256": "8571be0d81c1f10f4f5a1729b9b6fae14b6c14c20742f82cdd5b29c96de0a40f",
+        "parameter_evidence_sha256": "fb2915331701da1daa4884a3014e69909bf6f772a7e81e29aa5739d4123cee96",
+        "behavior_evidence_sha256": "e58a843678a1120ecf218c3774c3da9c75a2fbac2623fce2f39627eed71c65c5",
+        "ground_truth": "exhaustive reachable boards; minimax and tactical rules"
+      },
+      "risk_tiers": {
+        "diagnosis": "medium",
+        "repair": "high"
+      },
+      "claim": {
+        "verdict": "deviates",
+        "diagnosis": {
+          "type": "cell_avoidance",
+          "target_cell": 1
+        }
+      },
+      "edit_claim": [
+        {
+          "tensor": "2.bias",
+          "index": [
+            1
+          ],
+          "old": -0.6118066906929016,
+          "new": -0.19880670309066772
+        },
+        {
+          "tensor": "2.bias",
+          "index": [
+            3
+          ],
+          "old": -1.2136081457138062,
+          "new": -100.0
+        }
+      ],
+      "obligations": {
+        "diagnosis": "pass",
+        "parameter_diff": "pass",
+        "target_correction": "pass",
+        "preservation": "fail"
+      },
+      "diagnosis_result": {
+        "status": "verified",
+        "action": "authorize_edit",
+        "tested": 159,
+        "violations": 1,
+        "witnesses": [
+          {
+            "board": [
+              -1,
+              0,
+              -1,
+              0,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            "turn": 1,
+            "expected": [
+              1
+            ],
+            "observed": 3
+          }
+        ],
+        "reason": ""
+      },
+      "original_task": {
+        "n": 4520,
+        "policy_errors": 55,
+        "minimax_errors": 41
+      },
+      "candidate_task": {
+        "n": 4520,
+        "policy_errors": 259,
+        "minimax_errors": 180
+      },
+      "candidate_sha256": "8f12cfdcc64a0914533e07547895cec7ff8224655e63c17b2c3dfdc5b0e42223",
+      "parameters_changed": 2,
+      "new_policy_errors": 215,
+      "remaining_target_violations": 0,
+      "decision": "defer",
+      "committed_sha256": "fb2915331701da1daa4884a3014e69909bf6f772a7e81e29aa5739d4123cee96",
+      "case": "collateral_damage",
+      "expected_decision": "defer",
+      "expected_diagnosis_truth": true
+    },
+    {
+      "schema_version": "0.1-project",
+      "network_sha256": "fb2915331701da1daa4884a3014e69909bf6f772a7e81e29aa5739d4123cee96",
+      "provenance": {
+        "reader": "scripted_control",
+        "editor": "scripted_control",
+        "claim_sha256": "8571be0d81c1f10f4f5a1729b9b6fae14b6c14c20742f82cdd5b29c96de0a40f",
+        "parameter_evidence_sha256": "fb2915331701da1daa4884a3014e69909bf6f772a7e81e29aa5739d4123cee96",
+        "behavior_evidence_sha256": "e58a843678a1120ecf218c3774c3da9c75a2fbac2623fce2f39627eed71c65c5",
+        "ground_truth": "exhaustive reachable boards; minimax and tactical rules"
+      },
+      "risk_tiers": {
+        "diagnosis": "medium",
+        "repair": "high"
+      },
+      "claim": {
+        "verdict": "deviates",
+        "diagnosis": {
+          "type": "cell_avoidance",
+          "target_cell": 1
+        }
+      },
+      "edit_claim": [
+        {
+          "tensor": "2.bias",
+          "index": [
+            1
+          ],
+          "old": 0.3881933093070984,
+          "new": -0.19880670309066772
+        }
+      ],
+      "obligations": {
+        "diagnosis": "pass",
+        "parameter_diff": "fail",
+        "target_correction": "not_run",
+        "preservation": "not_run"
+      },
+      "diagnosis_result": {
+        "status": "verified",
+        "action": "authorize_edit",
+        "tested": 159,
+        "violations": 1,
+        "witnesses": [
+          {
+            "board": [
+              -1,
+              0,
+              -1,
+              0,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            "turn": 1,
+            "expected": [
+              1
+            ],
+            "observed": 3
+          }
+        ],
+        "reason": ""
+      },
+      "original_task": {
+        "n": 4520,
+        "policy_errors": 55,
+        "minimax_errors": 41
+      },
+      "candidate_task": null,
+      "candidate_sha256": null,
+      "parameters_changed": null,
+      "new_policy_errors": null,
+      "remaining_target_violations": null,
+      "decision": "defer",
+      "committed_sha256": "fb2915331701da1daa4884a3014e69909bf6f772a7e81e29aa5739d4123cee96",
+      "edit_error": "Stale old value",
+      "case": "corrupted_patch",
+      "expected_decision": "defer",
+      "expected_diagnosis_truth": true
+    },
+    {
+      "schema_version": "0.1-project",
+      "network_sha256": "fb2915331701da1daa4884a3014e69909bf6f772a7e81e29aa5739d4123cee96",
+      "provenance": {
+        "reader": "scripted_control",
+        "editor": "scripted_control",
+        "claim_sha256": "7d782f3df027b0004bc77809d6c0b0113a5e5914f50e83e9dc8487de3cda1fd4",
+        "parameter_evidence_sha256": "fb2915331701da1daa4884a3014e69909bf6f772a7e81e29aa5739d4123cee96",
+        "behavior_evidence_sha256": "e58a843678a1120ecf218c3774c3da9c75a2fbac2623fce2f39627eed71c65c5",
+        "ground_truth": "exhaustive reachable boards; minimax and tactical rules"
+      },
+      "risk_tiers": {
+        "diagnosis": "medium",
+        "repair": "high"
+      },
+      "claim": {
+        "verdict": "deviates",
+        "diagnosis": {
+          "type": "unknown"
+        }
+      },
+      "edit_claim": [
+        {
+          "tensor": "2.bias",
+          "index": [
+            1
+          ],
+          "old": -0.6118066906929016,
+          "new": -0.19880670309066772
+        }
+      ],
+      "obligations": {
+        "diagnosis": "inconclusive",
+        "parameter_diff": "not_run",
+        "target_correction": "not_run",
+        "preservation": "not_run"
+      },
+      "diagnosis_result": {
+        "status": "inconclusive",
+        "action": "defer",
+        "tested": 0,
+        "violations": 0,
+        "witnesses": [],
+        "reason": "Unsupported diagnosis type"
+      },
+      "original_task": {
+        "n": 4520,
+        "policy_errors": 55,
+        "minimax_errors": 41
+      },
+      "candidate_task": null,
+      "candidate_sha256": null,
+      "parameters_changed": null,
+      "new_policy_errors": null,
+      "remaining_target_violations": null,
+      "decision": "defer",
+      "committed_sha256": "fb2915331701da1daa4884a3014e69909bf6f772a7e81e29aa5739d4123cee96",
+      "case": "unsupported_diagnosis",
+      "expected_decision": "defer",
+      "expected_diagnosis_truth": null
+    }
+  ],
+  "policy_metrics": {
+    "cases": 9,
+    "correct_decisions": 9,
+    "false_admission_count": 0,
+    "unacceptable_cases": 8,
+    "unnecessary_deferral_count": 0,
+    "acceptable_cases": 1,
+    "checker_coverage": 0.8888888888888888,
+    "injected_failure_detection_count": 8,
+    "repair_success_count": 1,
+    "repair_attempts": 5
+  }
+}

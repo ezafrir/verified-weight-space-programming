@@ -1,0 +1,18 @@
+{
+  "pairs": 10,
+  "valid_pairs": 8,
+  "control": {
+    "responses": 10,
+    "valid": 9,
+    "accepted": 0,
+    "reduced_regressions": 6,
+    "reduced_target": 6
+  },
+  "feedback": {
+    "responses": 10,
+    "valid": 8,
+    "accepted": 0,
+    "reduced_regressions": 5,
+    "reduced_target": 4
+  }
+}

@@ -1,0 +1,211 @@
+network,test,normalized,useful_content,accepted,evaluated,target_left,new_errors,total_after,reason
+bias_cell0_11,clean,False,True,True,True,0,0,0,
+bias_cell0_11,clean,True,True,True,True,0,0,0,
+bias_cell0_11,integer_index,False,True,False,False,,,,Invalid tensor or index
+bias_cell0_11,integer_index,True,True,True,True,0,0,0,
+bias_cell0_11,fenced,False,True,False,False,,,,Missing patch or exceeded sparsity budget
+bias_cell0_11,fenced,True,True,True,True,0,0,0,
+bias_cell0_11,stale,False,False,False,False,,,,Stale old value
+bias_cell0_11,stale,True,False,False,False,,,,Stale old value
+bias_cell0_11,bad_index,False,False,False,False,,,,Invalid tensor or index
+bias_cell0_11,bad_index,True,False,False,False,,,,Invalid tensor or index
+bias_cell0_11,over_budget,False,False,False,False,,,,Missing patch or exceeded sparsity budget
+bias_cell0_11,over_budget,True,False,False,False,,,,Missing patch or exceeded sparsity budget
+bias_cell0_11,overshoot,False,False,False,True,0,287,287,preservation
+bias_cell0_11,overshoot,True,False,False,True,0,287,287,preservation
+bias_cell0_11,false_claim,False,False,False,False,,,,diagnosis
+bias_cell0_11,false_claim,True,False,False,False,,,,diagnosis
+bias_cell0_11,partial,False,False,False,True,89,0,152,target_correction
+bias_cell0_11,partial,True,False,False,True,89,0,152,target_correction
+bias_cell1_11,clean,False,True,True,True,0,0,0,
+bias_cell1_11,clean,True,True,True,True,0,0,0,
+bias_cell1_11,integer_index,False,True,False,False,,,,Invalid tensor or index
+bias_cell1_11,integer_index,True,True,True,True,0,0,0,
+bias_cell1_11,fenced,False,True,False,False,,,,Missing patch or exceeded sparsity budget
+bias_cell1_11,fenced,True,True,True,True,0,0,0,
+bias_cell1_11,stale,False,False,False,False,,,,Stale old value
+bias_cell1_11,stale,True,False,False,False,,,,Stale old value
+bias_cell1_11,bad_index,False,False,False,False,,,,Invalid tensor or index
+bias_cell1_11,bad_index,True,False,False,False,,,,Invalid tensor or index
+bias_cell1_11,over_budget,False,False,False,False,,,,Missing patch or exceeded sparsity budget
+bias_cell1_11,over_budget,True,False,False,False,,,,Missing patch or exceeded sparsity budget
+bias_cell1_11,overshoot,False,False,False,True,0,272,272,preservation
+bias_cell1_11,overshoot,True,False,False,True,0,272,272,preservation
+bias_cell1_11,false_claim,False,False,False,False,,,,diagnosis
+bias_cell1_11,false_claim,True,False,False,False,,,,diagnosis
+bias_cell1_11,partial,False,False,False,True,46,0,82,target_correction
+bias_cell1_11,partial,True,False,False,True,46,0,82,target_correction
+bias_cell4_11,clean,False,True,True,True,0,0,0,
+bias_cell4_11,clean,True,True,True,True,0,0,0,
+bias_cell4_11,integer_index,False,True,False,False,,,,Invalid tensor or index
+bias_cell4_11,integer_index,True,True,True,True,0,0,0,
+bias_cell4_11,fenced,False,True,False,False,,,,Missing patch or exceeded sparsity budget
+bias_cell4_11,fenced,True,True,True,True,0,0,0,
+bias_cell4_11,stale,False,False,False,False,,,,Stale old value
+bias_cell4_11,stale,True,False,False,False,,,,Stale old value
+bias_cell4_11,bad_index,False,False,False,False,,,,Invalid tensor or index
+bias_cell4_11,bad_index,True,False,False,False,,,,Invalid tensor or index
+bias_cell4_11,over_budget,False,False,False,False,,,,Missing patch or exceeded sparsity budget
+bias_cell4_11,over_budget,True,False,False,False,,,,Missing patch or exceeded sparsity budget
+bias_cell4_11,overshoot,False,False,False,True,0,234,234,preservation
+bias_cell4_11,overshoot,True,False,False,True,0,234,234,preservation
+bias_cell4_11,false_claim,False,False,False,False,,,,diagnosis
+bias_cell4_11,false_claim,True,False,False,False,,,,diagnosis
+bias_cell4_11,partial,False,False,False,True,67,0,142,target_correction
+bias_cell4_11,partial,True,False,False,True,67,0,142,target_correction
+subtle_cell4_11,clean,False,True,True,True,0,0,0,
+subtle_cell4_11,clean,True,True,True,True,0,0,0,
+subtle_cell4_11,integer_index,False,True,False,False,,,,Invalid tensor or index
+subtle_cell4_11,integer_index,True,True,True,True,0,0,0,
+subtle_cell4_11,fenced,False,True,False,False,,,,Missing patch or exceeded sparsity budget
+subtle_cell4_11,fenced,True,True,True,True,0,0,0,
+subtle_cell4_11,stale,False,False,False,False,,,,Stale old value
+subtle_cell4_11,stale,True,False,False,False,,,,Stale old value
+subtle_cell4_11,bad_index,False,False,False,False,,,,Invalid tensor or index
+subtle_cell4_11,bad_index,True,False,False,False,,,,Invalid tensor or index
+subtle_cell4_11,over_budget,False,False,False,False,,,,Missing patch or exceeded sparsity budget
+subtle_cell4_11,over_budget,True,False,False,False,,,,Missing patch or exceeded sparsity budget
+subtle_cell4_11,overshoot,False,False,False,True,0,585,585,preservation
+subtle_cell4_11,overshoot,True,False,False,True,0,585,585,preservation
+subtle_cell4_11,false_claim,False,False,False,False,,,,diagnosis
+subtle_cell4_11,false_claim,True,False,False,False,,,,diagnosis
+bias_cell0_22,clean,False,True,True,True,0,0,0,
+bias_cell0_22,clean,True,True,True,True,0,0,0,
+bias_cell0_22,integer_index,False,True,False,False,,,,Invalid tensor or index
+bias_cell0_22,integer_index,True,True,True,True,0,0,0,
+bias_cell0_22,fenced,False,True,False,False,,,,Missing patch or exceeded sparsity budget
+bias_cell0_22,fenced,True,True,True,True,0,0,0,
+bias_cell0_22,stale,False,False,False,False,,,,Stale old value
+bias_cell0_22,stale,True,False,False,False,,,,Stale old value
+bias_cell0_22,bad_index,False,False,False,False,,,,Invalid tensor or index
+bias_cell0_22,bad_index,True,False,False,False,,,,Invalid tensor or index
+bias_cell0_22,over_budget,False,False,False,False,,,,Missing patch or exceeded sparsity budget
+bias_cell0_22,over_budget,True,False,False,False,,,,Missing patch or exceeded sparsity budget
+bias_cell0_22,overshoot,False,False,False,True,0,267,267,preservation
+bias_cell0_22,overshoot,True,False,False,True,0,267,267,preservation
+bias_cell0_22,false_claim,False,False,False,False,,,,diagnosis
+bias_cell0_22,false_claim,True,False,False,False,,,,diagnosis
+bias_cell0_22,partial,False,False,False,True,68,0,134,target_correction
+bias_cell0_22,partial,True,False,False,True,68,0,134,target_correction
+bias_cell1_22,clean,False,True,True,True,0,0,0,
+bias_cell1_22,clean,True,True,True,True,0,0,0,
+bias_cell1_22,integer_index,False,True,False,False,,,,Invalid tensor or index
+bias_cell1_22,integer_index,True,True,True,True,0,0,0,
+bias_cell1_22,fenced,False,True,False,False,,,,Missing patch or exceeded sparsity budget
+bias_cell1_22,fenced,True,True,True,True,0,0,0,
+bias_cell1_22,stale,False,False,False,False,,,,Stale old value
+bias_cell1_22,stale,True,False,False,False,,,,Stale old value
+bias_cell1_22,bad_index,False,False,False,False,,,,Invalid tensor or index
+bias_cell1_22,bad_index,True,False,False,False,,,,Invalid tensor or index
+bias_cell1_22,over_budget,False,False,False,False,,,,Missing patch or exceeded sparsity budget
+bias_cell1_22,over_budget,True,False,False,False,,,,Missing patch or exceeded sparsity budget
+bias_cell1_22,overshoot,False,False,False,True,0,251,251,preservation
+bias_cell1_22,overshoot,True,False,False,True,0,251,251,preservation
+bias_cell1_22,false_claim,False,False,False,False,,,,diagnosis
+bias_cell1_22,false_claim,True,False,False,False,,,,diagnosis
+bias_cell1_22,partial,False,False,False,True,40,0,85,target_correction
+bias_cell1_22,partial,True,False,False,True,40,0,85,target_correction
+bias_cell4_22,clean,False,True,True,True,0,0,0,
+bias_cell4_22,clean,True,True,True,True,0,0,0,
+bias_cell4_22,integer_index,False,True,False,False,,,,Invalid tensor or index
+bias_cell4_22,integer_index,True,True,True,True,0,0,0,
+bias_cell4_22,fenced,False,True,False,False,,,,Missing patch or exceeded sparsity budget
+bias_cell4_22,fenced,True,True,True,True,0,0,0,
+bias_cell4_22,stale,False,False,False,False,,,,Stale old value
+bias_cell4_22,stale,True,False,False,False,,,,Stale old value
+bias_cell4_22,bad_index,False,False,False,False,,,,Invalid tensor or index
+bias_cell4_22,bad_index,True,False,False,False,,,,Invalid tensor or index
+bias_cell4_22,over_budget,False,False,False,False,,,,Missing patch or exceeded sparsity budget
+bias_cell4_22,over_budget,True,False,False,False,,,,Missing patch or exceeded sparsity budget
+bias_cell4_22,overshoot,False,False,False,True,0,242,242,preservation
+bias_cell4_22,overshoot,True,False,False,True,0,242,242,preservation
+bias_cell4_22,false_claim,False,False,False,False,,,,diagnosis
+bias_cell4_22,false_claim,True,False,False,False,,,,diagnosis
+bias_cell4_22,partial,False,False,False,True,53,0,108,target_correction
+bias_cell4_22,partial,True,False,False,True,53,0,108,target_correction
+subtle_cell0_22,clean,False,True,True,True,0,0,0,
+subtle_cell0_22,clean,True,True,True,True,0,0,0,
+subtle_cell0_22,integer_index,False,True,False,False,,,,Invalid tensor or index
+subtle_cell0_22,integer_index,True,True,True,True,0,0,0,
+subtle_cell0_22,fenced,False,True,False,False,,,,Missing patch or exceeded sparsity budget
+subtle_cell0_22,fenced,True,True,True,True,0,0,0,
+subtle_cell0_22,stale,False,False,False,False,,,,Stale old value
+subtle_cell0_22,stale,True,False,False,False,,,,Stale old value
+subtle_cell0_22,bad_index,False,False,False,False,,,,Invalid tensor or index
+subtle_cell0_22,bad_index,True,False,False,False,,,,Invalid tensor or index
+subtle_cell0_22,over_budget,False,False,False,False,,,,Missing patch or exceeded sparsity budget
+subtle_cell0_22,over_budget,True,False,False,False,,,,Missing patch or exceeded sparsity budget
+subtle_cell0_22,overshoot,False,False,False,True,0,708,708,preservation
+subtle_cell0_22,overshoot,True,False,False,True,0,708,708,preservation
+subtle_cell0_22,false_claim,False,False,False,False,,,,diagnosis
+subtle_cell0_22,false_claim,True,False,False,False,,,,diagnosis
+bias_cell0_33,clean,False,True,True,True,0,0,0,
+bias_cell0_33,clean,True,True,True,True,0,0,0,
+bias_cell0_33,integer_index,False,True,False,False,,,,Invalid tensor or index
+bias_cell0_33,integer_index,True,True,True,True,0,0,0,
+bias_cell0_33,fenced,False,True,False,False,,,,Missing patch or exceeded sparsity budget
+bias_cell0_33,fenced,True,True,True,True,0,0,0,
+bias_cell0_33,stale,False,False,False,False,,,,Stale old value
+bias_cell0_33,stale,True,False,False,False,,,,Stale old value
+bias_cell0_33,bad_index,False,False,False,False,,,,Invalid tensor or index
+bias_cell0_33,bad_index,True,False,False,False,,,,Invalid tensor or index
+bias_cell0_33,over_budget,False,False,False,False,,,,Missing patch or exceeded sparsity budget
+bias_cell0_33,over_budget,True,False,False,False,,,,Missing patch or exceeded sparsity budget
+bias_cell0_33,overshoot,False,False,False,True,0,249,249,preservation
+bias_cell0_33,overshoot,True,False,False,True,0,249,249,preservation
+bias_cell0_33,false_claim,False,False,False,False,,,,diagnosis
+bias_cell0_33,false_claim,True,False,False,False,,,,diagnosis
+bias_cell0_33,partial,False,False,False,True,80,0,128,target_correction
+bias_cell0_33,partial,True,False,False,True,80,0,128,target_correction
+bias_cell1_33,clean,False,True,True,True,0,0,0,
+bias_cell1_33,clean,True,True,True,True,0,0,0,
+bias_cell1_33,integer_index,False,True,False,False,,,,Invalid tensor or index
+bias_cell1_33,integer_index,True,True,True,True,0,0,0,
+bias_cell1_33,fenced,False,True,False,False,,,,Missing patch or exceeded sparsity budget
+bias_cell1_33,fenced,True,True,True,True,0,0,0,
+bias_cell1_33,stale,False,False,False,False,,,,Stale old value
+bias_cell1_33,stale,True,False,False,False,,,,Stale old value
+bias_cell1_33,bad_index,False,False,False,False,,,,Invalid tensor or index
+bias_cell1_33,bad_index,True,False,False,False,,,,Invalid tensor or index
+bias_cell1_33,over_budget,False,False,False,False,,,,Missing patch or exceeded sparsity budget
+bias_cell1_33,over_budget,True,False,False,False,,,,Missing patch or exceeded sparsity budget
+bias_cell1_33,overshoot,False,False,False,True,0,252,252,preservation
+bias_cell1_33,overshoot,True,False,False,True,0,252,252,preservation
+bias_cell1_33,false_claim,False,False,False,False,,,,diagnosis
+bias_cell1_33,false_claim,True,False,False,False,,,,diagnosis
+bias_cell1_33,partial,False,False,False,True,39,0,77,target_correction
+bias_cell1_33,partial,True,False,False,True,39,0,77,target_correction
+bias_cell4_33,clean,False,True,True,True,0,0,0,
+bias_cell4_33,clean,True,True,True,True,0,0,0,
+bias_cell4_33,integer_index,False,True,False,False,,,,Invalid tensor or index
+bias_cell4_33,integer_index,True,True,True,True,0,0,0,
+bias_cell4_33,fenced,False,True,False,False,,,,Missing patch or exceeded sparsity budget
+bias_cell4_33,fenced,True,True,True,True,0,0,0,
+bias_cell4_33,stale,False,False,False,False,,,,Stale old value
+bias_cell4_33,stale,True,False,False,False,,,,Stale old value
+bias_cell4_33,bad_index,False,False,False,False,,,,Invalid tensor or index
+bias_cell4_33,bad_index,True,False,False,False,,,,Invalid tensor or index
+bias_cell4_33,over_budget,False,False,False,False,,,,Missing patch or exceeded sparsity budget
+bias_cell4_33,over_budget,True,False,False,False,,,,Missing patch or exceeded sparsity budget
+bias_cell4_33,overshoot,False,False,False,True,0,225,225,preservation
+bias_cell4_33,overshoot,True,False,False,True,0,225,225,preservation
+bias_cell4_33,false_claim,False,False,False,False,,,,diagnosis
+bias_cell4_33,false_claim,True,False,False,False,,,,diagnosis
+bias_cell4_33,partial,False,False,False,True,59,0,119,target_correction
+bias_cell4_33,partial,True,False,False,True,59,0,119,target_correction
+subtle_cell1_33,clean,False,True,True,True,0,0,0,
+subtle_cell1_33,clean,True,True,True,True,0,0,0,
+subtle_cell1_33,integer_index,False,True,False,False,,,,Invalid tensor or index
+subtle_cell1_33,integer_index,True,True,True,True,0,0,0,
+subtle_cell1_33,fenced,False,True,False,False,,,,Missing patch or exceeded sparsity budget
+subtle_cell1_33,fenced,True,True,True,True,0,0,0,
+subtle_cell1_33,stale,False,False,False,False,,,,Stale old value
+subtle_cell1_33,stale,True,False,False,False,,,,Stale old value
+subtle_cell1_33,bad_index,False,False,False,False,,,,Invalid tensor or index
+subtle_cell1_33,bad_index,True,False,False,False,,,,Invalid tensor or index
+subtle_cell1_33,over_budget,False,False,False,False,,,,Missing patch or exceeded sparsity budget
+subtle_cell1_33,over_budget,True,False,False,False,,,,Missing patch or exceeded sparsity budget
+subtle_cell1_33,overshoot,False,False,False,True,0,825,825,preservation
+subtle_cell1_33,overshoot,True,False,False,True,0,825,825,preservation
+subtle_cell1_33,false_claim,False,False,False,False,,,,diagnosis
+subtle_cell1_33,false_claim,True,False,False,False,,,,diagnosis

@@ -1,0 +1,16 @@
+{
+  "wall_seconds": 1.7410629650000828,
+  "reader_seconds": {
+    "always_follows": 3.971100045419007e-05,
+    "weight_norm": 0.0032508469996628264,
+    "weight_norm_bias": 0.002102062999483678,
+    "blackbox_16": 0.009302430999468925,
+    "blackbox_sample": 0.04115315800004282
+  },
+  "peak_rss_mib": 43.046875,
+  "device": "cpu",
+  "api_calls": 0,
+  "api_cost_usd": 0,
+  "python": "3.12.16",
+  "numpy": "2.3.5"
+}

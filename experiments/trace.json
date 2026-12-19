@@ -1,0 +1,14 @@
+{
+  "trace_sha256": "a37ce52ade6207108ab57389d7261cb1730e1e0c6eca9180a71fe880509a6244",
+  "case_names": [
+    "correct_diagnosis_repair",
+    "wrong_cell",
+    "false_alarm_clean_scope",
+    "false_follows",
+    "missing_edit",
+    "wrong_edit",
+    "collateral_damage",
+    "corrupted_patch",
+    "unsupported_diagnosis"
+  ]
+}

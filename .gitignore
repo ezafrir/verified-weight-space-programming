@@ -1,0 +1,15 @@
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.py[cod]
+.env
+.env.*
+*.key
+*.pem
+*:Zone.Identifier
+.DS_Store
+/experiments/reproduced/
+/experiments/retrained/
+/experiments/accepted/

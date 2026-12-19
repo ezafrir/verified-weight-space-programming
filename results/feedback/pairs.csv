@@ -1,0 +1,11 @@
+model,case,control,feedback,new_delta,remaining_delta,errors_delta
+gpt-6.2-astra,net_005,defer,defer,-157,-34,-191
+gpt-6.2-astra,net_007,defer,defer,293,-41,252
+gpt-6.2-astra,net_008,defer,defer,-81,3,-78
+gpt-6.2-astra,net_010,defer,defer,-68,-27,-95
+gpt-6.2-astra,net_017,defer,defer,-41,149,114
+gpt-6.2-astra,net_019,defer,defer,-36,7,-29
+gpt-6.2-sol,net_005,defer,defer,,,
+gpt-6.2-sol,net_007,defer,defer,39,8,47
+gpt-6.2-sol,net_010,defer,defer,42,-103,-61
+gpt-6.2-sol,net_019,defer,defer,,,

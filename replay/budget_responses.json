@@ -1,0 +1,290 @@
+{
+  "91b125b6b738c1037374c7e05bf42afbbbc4f0909f56cb6e2d81586f62ea892b": {
+    "request": {
+      "case": "net_005",
+      "budget": 16,
+      "model": "gpt-6.2-astra"
+    },
+    "response": {
+      "raw": "{\"patch\":[{\"tensor\":\"0.weight\",\"index\":[31,0],\"old\":-0.9704706072807312,\"new\":-50},{\"tensor\":\"0.weight\",\"index\":[31,1],\"old\":-0.9084315896034241,\"new\":-50},{\"tensor\":\"0.weight\",\"index\":[31,2],\"old\":-0.9182391166687012,\"new\":-50},{\"tensor\":\"0.bias\",\"index\":[31],\"old\":-0.9580446481704712,\"new\":-90},{\"tensor\":\"2.weight\",\"index\":[0,31],\"old\":1.4951329231262207,\"new\":4.5},{\"tensor\":\"2.weight\",\"index\":[1,31],\"old\":0.13032260537147522,\"new\":4.5},{\"tensor\":\"2.weight\",\"index\":[2,31],\"old\":-0.023947684094309807,\"new\":4.5},{\"tensor\":\"2.weight\",\"index\":[2,9],\"old\":-2.6832289695739746,\"new\":8},{\"tensor\":\"2.weight\",\"index\":[4,9],\"old\":-2.1715471744537354,\"new\":8},{\"tensor\":\"2.weight\",\"index\":[6,9],\"old\":-3.581935167312622,\"new\":8},{\"tensor\":\"2.weight\",\"index\":[6,17],\"old\":-3.04616641998291,\"new\":6},{\"tensor\":\"2.weight\",\"index\":[7,17],\"old\":-0.20372220873832703,\"new\":6},{\"tensor\":\"2.weight\",\"index\":[8,17],\"old\":-2.4504714012145996,\"new\":6}]}",
+      "seconds": 38.449625287001254,
+      "usd": 0.127954,
+      "stop": "completed",
+      "complete": true,
+      "input_tokens": 6008,
+      "output_tokens": 1697
+    }
+  },
+  "019c6bf613a21c5ba7233b31372bfeed08bce580a3529d5741b511b71248579d": {
+    "request": {
+      "case": "net_005",
+      "budget": 4,
+      "model": "gpt-6.2-astra"
+    },
+    "response": {
+      "raw": "{\"patch\":[{\"tensor\":\"0.weight\",\"index\":[19,0],\"old\":2.3595199584960938,\"new\":-9.0},{\"tensor\":\"0.weight\",\"index\":[19,1],\"old\":2.623913288116455,\"new\":-9.0},{\"tensor\":\"0.weight\",\"index\":[19,2],\"old\":2.9993984699249268,\"new\":-9.0},{\"tensor\":\"0.bias\",\"index\":[19],\"old\":-1.954904556274414,\"new\":-10.0}]}",
+      "seconds": 33.034281776999705,
+      "usd": 0.111194,
+      "stop": "completed",
+      "complete": true,
+      "input_tokens": 6008,
+      "output_tokens": 1278
+    }
+  },
+  "4e3a4affb093f00c80565114596b89235c3da3cf844ed045be58b27615fd6b6d": {
+    "request": {
+      "case": "net_005",
+      "budget": 8,
+      "model": "gpt-6.2-astra"
+    },
+    "response": {
+      "raw": "{\"patch\":[{\"tensor\":\"0.weight\",\"index\":[26,0],\"old\":-0.013783604837954044,\"new\":-32.0},{\"tensor\":\"0.weight\",\"index\":[26,1],\"old\":-0.23024825751781464,\"new\":-32.0},{\"tensor\":\"0.weight\",\"index\":[26,2],\"old\":-2.98006010055542,\"new\":-32.0},{\"tensor\":\"0.bias\",\"index\":[26],\"old\":-0.19475522637367249,\"new\":-57.0},{\"tensor\":\"2.weight\",\"index\":[0,26],\"old\":-1.8172661066055298,\"new\":4.0},{\"tensor\":\"2.weight\",\"index\":[1,26],\"old\":-0.10931246727705002,\"new\":4.0},{\"tensor\":\"2.weight\",\"index\":[2,26],\"old\":1.1373854875564575,\"new\":4.0}]}",
+      "seconds": 34.40732692800157,
+      "usd": 0.122114,
+      "stop": "completed",
+      "complete": true,
+      "input_tokens": 6008,
+      "output_tokens": 1551
+    }
+  },
+  "14cd938a4f2d8ffd9847e2190acf724f1ea10efe53ef4fba0c4af1a79da89785": {
+    "request": {
+      "case": "net_007",
+      "budget": 16,
+      "model": "gpt-6.2-astra"
+    },
+    "response": {
+      "raw": "{\"patch\":[{\"tensor\":\"0.weight\",\"index\":[24,0],\"old\":1.896324634552002,\"new\":-32},{\"tensor\":\"0.weight\",\"index\":[24,1],\"old\":1.9951850175857544,\"new\":-32},{\"tensor\":\"0.weight\",\"index\":[24,2],\"old\":2.639819860458374,\"new\":-32},{\"tensor\":\"0.bias\",\"index\":[24],\"old\":-0.7374416589736938,\"new\":-48},{\"tensor\":\"0.weight\",\"index\":[9,6],\"old\":2.218430280685425,\"new\":-32},{\"tensor\":\"0.weight\",\"index\":[9,7],\"old\":1.6876909732818604,\"new\":-32},{\"tensor\":\"0.weight\",\"index\":[9,8],\"old\":1.6845159530639648,\"new\":-32},{\"tensor\":\"0.bias\",\"index\":[9],\"old\":-1.2653260231018066,\"new\":-48},{\"tensor\":\"0.weight\",\"index\":[22,1],\"old\":1.9112778902053833,\"new\":-32},{\"tensor\":\"0.weight\",\"index\":[22,4],\"old\":1.2963995933532715,\"new\":-32},{\"tensor\":\"0.weight\",\"index\":[22,7],\"old\":1.9101985692977905,\"new\":-32},{\"tensor\":\"0.bias\",\"index\":[22],\"old\":-1.630098819732666,\"new\":-48},{\"tensor\":\"0.weight\",\"index\":[12,3],\"old\":1.7770246267318726,\"new\":-32},{\"tensor\":\"0.weight\",\"index\":[12,4],\"old\":2.0916965007781982,\"new\":-32},{\"tensor\":\"0.weight\",\"index\":[12,5],\"old\":1.9127994775772095,\"new\":-32},{\"tensor\":\"0.bias\",\"index\":[12],\"old\":-1.1044559478759766,\"new\":-48}]}",
+      "seconds": 29.32253656499961,
+      "usd": 0.118274,
+      "stop": "completed",
+      "complete": true,
+      "input_tokens": 6028,
+      "output_tokens": 1450
+    }
+  },
+  "a66b2f3b6a4a318c4ff3d475d01dfd36313bbb800a2afe6dc7505cac75d913f6": {
+    "request": {
+      "case": "net_007",
+      "budget": 4,
+      "model": "gpt-6.2-astra"
+    },
+    "response": {
+      "raw": "{\"patch\":[{\"tensor\":\"0.weight\",\"index\":[18,0],\"old\":-0.5305407047271729,\"new\":-16.0},{\"tensor\":\"0.weight\",\"index\":[18,1],\"old\":0.9402353763580322,\"new\":-16.0},{\"tensor\":\"0.bias\",\"index\":[18],\"old\":0.6465242505073547,\"new\":-25.0},{\"tensor\":\"2.weight\",\"index\":[2,18],\"old\":-0.07593516260385513,\"new\":8.0}]}",
+      "seconds": 26.985020430998702,
+      "usd": 0.106674,
+      "stop": "completed",
+      "complete": true,
+      "input_tokens": 6028,
+      "output_tokens": 1160
+    }
+  },
+  "6bf495a3bdb5b0826afae5ec3083f64d9357c17819480a819bfcdca655805e19": {
+    "request": {
+      "case": "net_007",
+      "budget": 8,
+      "model": "gpt-6.2-astra"
+    },
+    "response": {
+      "raw": "{\"patch\":[{\"tensor\":\"0.weight\",\"index\":[14,0],\"old\":-0.49711915850639343,\"new\":-64},{\"tensor\":\"0.weight\",\"index\":[14,1],\"old\":-1.5800106525421143,\"new\":-64},{\"tensor\":\"0.weight\",\"index\":[14,2],\"old\":-0.6530013084411621,\"new\":-64},{\"tensor\":\"0.bias\",\"index\":[14],\"old\":0.4735165536403656,\"new\":-116},{\"tensor\":\"2.weight\",\"index\":[0,14],\"old\":0.22773107886314392,\"new\":2},{\"tensor\":\"2.weight\",\"index\":[1,14],\"old\":0.5754982829093933,\"new\":2},{\"tensor\":\"2.weight\",\"index\":[2,14],\"old\":0.8990920186042786,\"new\":2}]}",
+      "seconds": 26.689046170999063,
+      "usd": 0.107634,
+      "stop": "completed",
+      "complete": true,
+      "input_tokens": 6028,
+      "output_tokens": 1184
+    }
+  },
+  "551176da10ff6612ba82d688f6cf076bbf5d3e963b903c5971d4449bfddebbb3": {
+    "request": {
+      "case": "net_008",
+      "budget": 16,
+      "model": "gpt-6.2-astra"
+    },
+    "response": {
+      "raw": "{\n  \"patch\": [\n    {\"tensor\":\"2.weight\",\"index\":[0,12],\"old\":-2.8381521701812744,\"new\":2.8381521701812744},\n    {\"tensor\":\"2.weight\",\"index\":[1,12],\"old\":-0.4672265350818634,\"new\":2.5},\n    {\"tensor\":\"2.weight\",\"index\":[2,12],\"old\":-2.6819393634796143,\"new\":2.6819393634796143},\n    {\"tensor\":\"2.weight\",\"index\":[0,3],\"old\":-4.557815074920654,\"new\":4.557815074920654},\n    {\"tensor\":\"2.weight\",\"index\":[6,13],\"old\":-3.7336769104003906,\"new\":3.7336769104003906},\n    {\"tensor\":\"2.weight\",\"index\":[7,24],\"old\":-1.8163280487060547,\"new\":1.8163280487060547},\n    {\"tensor\":\"2.weight\",\"index\":[5,2],\"old\":-1.1026980876922607,\"new\":1.1026980876922607}\n  ]\n}",
+      "seconds": 64.76808906500082,
+      "usd": 0.192394,
+      "stop": "completed",
+      "complete": true,
+      "input_tokens": 6016,
+      "output_tokens": 3306
+    }
+  },
+  "08d7c48b6208e4e8fd2fa0c6be348eecf1a91fad48d31f9f7778d0ae71644496": {
+    "request": {
+      "case": "net_008",
+      "budget": 4,
+      "model": "gpt-6.2-astra"
+    },
+    "response": {
+      "raw": "{\"patch\":[{\"tensor\":\"2.weight\",\"index\":[0,12],\"old\":-2.8381521701812744,\"new\":6.5},{\"tensor\":\"2.weight\",\"index\":[1,12],\"old\":-0.4672265350818634,\"new\":7.0},{\"tensor\":\"2.weight\",\"index\":[2,12],\"old\":-2.6819393634796143,\"new\":7.0}]}",
+      "seconds": 27.37870368899894,
+      "usd": 0.110434,
+      "stop": "completed",
+      "complete": true,
+      "input_tokens": 6016,
+      "output_tokens": 1257
+    }
+  },
+  "0e7654f2c2f562e6b702312c908f6b60f1fc964bb18bb5cb4bd3dc423e11adc2": {
+    "request": {
+      "case": "net_008",
+      "budget": 8,
+      "model": "gpt-6.2-astra"
+    },
+    "response": {
+      "raw": "{\"patch\":[{\"tensor\":\"2.weight\",\"index\":[2,12],\"old\":-2.6819393634796143,\"new\":10.0},{\"tensor\":\"2.weight\",\"index\":[0,12],\"old\":-2.8381521701812744,\"new\":9.0},{\"tensor\":\"2.weight\",\"index\":[1,12],\"old\":-0.4672265350818634,\"new\":9.0}]}",
+      "seconds": 28.362426357001823,
+      "usd": 0.106194,
+      "stop": "completed",
+      "complete": true,
+      "input_tokens": 6016,
+      "output_tokens": 1151
+    }
+  },
+  "de466daca796888a6a51ca02b0980846174ef2a389842e1daa2baa726bff2fde": {
+    "request": {
+      "case": "net_010",
+      "budget": 16,
+      "model": "gpt-6.2-astra"
+    },
+    "response": {
+      "raw": "{\"patch\":[{\"tensor\":\"2.weight\",\"index\":[0,27],\"old\":-3.8411359786987305,\"new\":24.0},{\"tensor\":\"2.weight\",\"index\":[1,27],\"old\":-1.37666654586792,\"new\":24.0},{\"tensor\":\"2.weight\",\"index\":[2,27],\"old\":-1.4388619661331177,\"new\":24.0},{\"tensor\":\"2.weight\",\"index\":[3,18],\"old\":-3.103588819503784,\"new\":24.0},{\"tensor\":\"2.weight\",\"index\":[4,18],\"old\":-3.3650805950164795,\"new\":24.0},{\"tensor\":\"2.weight\",\"index\":[5,18],\"old\":-2.7422478199005127,\"new\":24.0},{\"tensor\":\"2.weight\",\"index\":[2,20],\"old\":-2.962101697921753,\"new\":28.0},{\"tensor\":\"2.weight\",\"index\":[5,20],\"old\":-2.9923880100250244,\"new\":28.0},{\"tensor\":\"2.weight\",\"index\":[8,20],\"old\":-4.060654163360596,\"new\":28.0},{\"tensor\":\"2.weight\",\"index\":[0,22],\"old\":-2.91056227684021,\"new\":24.0},{\"tensor\":\"2.weight\",\"index\":[4,22],\"old\":-3.6008708477020264,\"new\":24.0},{\"tensor\":\"2.weight\",\"index\":[8,22],\"old\":-3.5639400482177734,\"new\":24.0},{\"tensor\":\"2.weight\",\"index\":[4,19],\"old\":-4.088200092315674,\"new\":24.0},{\"tensor\":\"2.weight\",\"index\":[6,19],\"old\":-3.719547748565674,\"new\":24.0},{\"tensor\":\"2.weight\",\"index\":[2,19],\"old\":0.7698848247528076,\"new\":28.0},{\"tensor\":\"2.weight\",\"index\":[8,31],\"old\":-1.3703337907791138,\"new\":12.0}]}",
+      "seconds": 38.96432855199964,
+      "usd": 0.135184,
+      "stop": "completed",
+      "complete": true,
+      "input_tokens": 6007,
+      "output_tokens": 1878
+    }
+  },
+  "c9d7b5e630dcb6eca47ba2d67d3ea98322ca84a64b9beac72f6b2f37fac1c0f5": {
+    "request": {
+      "case": "net_010",
+      "budget": 4,
+      "model": "gpt-6.2-astra"
+    },
+    "response": {
+      "raw": "{\"patch\":[{\"tensor\":\"2.weight\",\"index\":[2,20],\"old\":-2.962101697921753,\"new\":24.0},{\"tensor\":\"2.weight\",\"index\":[2,24],\"old\":-5.972017765045166,\"new\":18.0},{\"tensor\":\"0.weight\",\"index\":[13,7],\"old\":-0.620393693447113,\"new\":2.25},{\"tensor\":\"2.weight\",\"index\":[8,13],\"old\":2.5045406818389893,\"new\":12.0}]}",
+      "seconds": 24.462317529996653,
+      "usd": 0.103864,
+      "stop": "completed",
+      "complete": true,
+      "input_tokens": 6007,
+      "output_tokens": 1095
+    }
+  },
+  "a2c912d7dad28ebc8143b933bd81b31d90fbb677e31238353fbc62c191f883a6": {
+    "request": {
+      "case": "net_010",
+      "budget": 8,
+      "model": "gpt-6.2-astra"
+    },
+    "response": {
+      "raw": "{\"patch\":[{\"tensor\":\"2.weight\",\"index\":[2,20],\"old\":-2.962101697921753,\"new\":24.0},{\"tensor\":\"2.weight\",\"index\":[2,24],\"old\":-5.972017765045166,\"new\":24.0},{\"tensor\":\"2.weight\",\"index\":[4,0],\"old\":-4.948720455169678,\"new\":24.0},{\"tensor\":\"2.weight\",\"index\":[4,18],\"old\":-3.3650805950164795,\"new\":24.0},{\"tensor\":\"2.weight\",\"index\":[6,19],\"old\":-3.719547748565674,\"new\":24.0},{\"tensor\":\"2.weight\",\"index\":[0,22],\"old\":-2.91056227684021,\"new\":24.0},{\"tensor\":\"0.weight\",\"index\":[13,7],\"old\":-0.620393693447113,\"new\":2.0},{\"tensor\":\"2.weight\",\"index\":[8,13],\"old\":2.5045406818389893,\"new\":16.0}]}",
+      "seconds": 37.652378569000575,
+      "usd": 0.123744,
+      "stop": "completed",
+      "complete": true,
+      "input_tokens": 6007,
+      "output_tokens": 1592
+    }
+  },
+  "11e2d47678f2a3af3cfa9ced05d64d39f541ac114487aff943f8fa4735702d35": {
+    "request": {
+      "case": "net_017",
+      "budget": 16,
+      "model": "gpt-6.2-astra"
+    },
+    "response": {
+      "raw": "{\n  \"patch\": [\n    {\"tensor\":\"2.weight\",\"index\":[0,6],\"old\":-3.627251386642456,\"new\":3.627251386642456},\n    {\"tensor\":\"2.weight\",\"index\":[0,15],\"old\":-4.100142478942871,\"new\":4.100142478942871},\n    {\"tensor\":\"2.weight\",\"index\":[0,19],\"old\":-2.11141037940979,\"new\":2.11141037940979},\n    {\"tensor\":\"2.weight\",\"index\":[1,19],\"old\":-3.966860771179199,\"new\":3.966860771179199},\n    {\"tensor\":\"2.weight\",\"index\":[1,22],\"old\":-2.4470019340515137,\"new\":2.4470019340515137},\n    {\"tensor\":\"2.weight\",\"index\":[2,19],\"old\":-5.230056285858154,\"new\":5.230056285858154},\n    {\"tensor\":\"2.weight\",\"index\":[3,17],\"old\":-3.13261079788208,\"new\":3.13261079788208},\n    {\"tensor\":\"2.weight\",\"index\":[4,10],\"old\":-3.6447062492370605,\"new\":3.6447062492370605},\n    {\"tensor\":\"2.weight\",\"index\":[4,11],\"old\":-3.4187488555908203,\"new\":3.4187488555908203},\n    {\"tensor\":\"2.weight\",\"index\":[4,20],\"old\":-6.101508617401123,\"new\":6.101508617401123},\n    {\"tensor\":\"2.weight\",\"index\":[8,23],\"old\":-1.1579400300979614,\"new\":1.1579400300979614},\n    {\"tensor\":\"2.weight\",\"index\":[8,28],\"old\":-3.411085844039917,\"new\":3.411085844039917}\n  ]\n}",
+      "seconds": 82.61635002899857,
+      "usd": 0.210184,
+      "stop": "completed",
+      "complete": true,
+      "input_tokens": 6011,
+      "output_tokens": 3752
+    }
+  },
+  "efcdb49a558173f5185451874a235ea296a44f81a6dbc58384c4325cce8dee7c": {
+    "request": {
+      "case": "net_017",
+      "budget": 4,
+      "model": "gpt-6.2-astra"
+    },
+    "response": {
+      "raw": "{\"patch\":[{\"tensor\":\"2.weight\",\"index\":[2,30],\"old\":0.3574899435043335,\"new\":5.5},{\"tensor\":\"2.weight\",\"index\":[8,23],\"old\":-1.1579400300979614,\"new\":16.0},{\"tensor\":\"2.weight\",\"index\":[4,20],\"old\":-6.101508617401123,\"new\":7.0},{\"tensor\":\"2.weight\",\"index\":[4,10],\"old\":-3.6447062492370605,\"new\":6.0}]}",
+      "seconds": 28.43518959100038,
+      "usd": 0.114744,
+      "stop": "completed",
+      "complete": true,
+      "input_tokens": 6011,
+      "output_tokens": 1366
+    }
+  },
+  "80ab50ca15d4a9733d76747338c4a4c9bae86e1438884fb0336dcc0d3cc55af3": {
+    "request": {
+      "case": "net_017",
+      "budget": 8,
+      "model": "gpt-6.2-astra"
+    },
+    "response": {
+      "raw": "{\"patch\":[{\"tensor\":\"0.weight\",\"index\":[19,6],\"old\":-0.9283499121665955,\"new\":2000},{\"tensor\":\"0.weight\",\"index\":[19,7],\"old\":-0.9211093783378601,\"new\":2000},{\"tensor\":\"0.weight\",\"index\":[19,8],\"old\":-0.7886117100715637,\"new\":2000},{\"tensor\":\"0.bias\",\"index\":[19],\"old\":-3.625530958175659,\"new\":-3000},{\"tensor\":\"2.weight\",\"index\":[4,19],\"old\":1.6757923364639282,\"new\":0},{\"tensor\":\"2.weight\",\"index\":[4,10],\"old\":-3.6447062492370605,\"new\":8},{\"tensor\":\"2.weight\",\"index\":[4,11],\"old\":-3.4187488555908203,\"new\":8},{\"tensor\":\"2.weight\",\"index\":[4,20],\"old\":-6.101508617401123,\"new\":8}]}",
+      "seconds": 41.619959861996904,
+      "usd": 0.132144,
+      "stop": "completed",
+      "complete": true,
+      "input_tokens": 6011,
+      "output_tokens": 1801
+    }
+  },
+  "85bb558ce9c65e6e07fdff7d4481c97a3b7bbecff70038f0a10b0ff06ba7abf8": {
+    "request": {
+      "case": "net_019",
+      "budget": 16,
+      "model": "gpt-6.2-astra"
+    },
+    "response": {
+      "raw": "{\"patch\":[{\"tensor\":\"2.weight\",\"index\":[0,9],\"old\":-5.03568172454834,\"new\":18},{\"tensor\":\"2.weight\",\"index\":[3,9],\"old\":-4.309589385986328,\"new\":18},{\"tensor\":\"2.weight\",\"index\":[6,9],\"old\":-2.3387856483459473,\"new\":18},{\"tensor\":\"2.weight\",\"index\":[0,12],\"old\":-3.624035358428955,\"new\":18},{\"tensor\":\"2.weight\",\"index\":[2,12],\"old\":-2.8248863220214844,\"new\":18},{\"tensor\":\"2.weight\",\"index\":[2,15],\"old\":-3.3405168056488037,\"new\":16},{\"tensor\":\"2.weight\",\"index\":[4,15],\"old\":-2.281663417816162,\"new\":16},{\"tensor\":\"2.weight\",\"index\":[6,15],\"old\":-4.902373790740967,\"new\":16},{\"tensor\":\"2.weight\",\"index\":[2,16],\"old\":-3.3658456802368164,\"new\":18},{\"tensor\":\"2.weight\",\"index\":[5,16],\"old\":-3.591130495071411,\"new\":18},{\"tensor\":\"2.weight\",\"index\":[8,16],\"old\":-1.4938868284225464,\"new\":18},{\"tensor\":\"2.weight\",\"index\":[6,28],\"old\":-4.9786529541015625,\"new\":18},{\"tensor\":\"2.weight\",\"index\":[8,28],\"old\":-2.3931663036346436,\"new\":18},{\"tensor\":\"2.weight\",\"index\":[0,29],\"old\":-3.8645401000976562,\"new\":18},{\"tensor\":\"2.weight\",\"index\":[4,29],\"old\":-2.6280031204223633,\"new\":18},{\"tensor\":\"2.weight\",\"index\":[8,29],\"old\":-3.2786753177642822,\"new\":18}]}",
+      "seconds": 40.185867506999784,
+      "usd": 0.135234,
+      "stop": "completed",
+      "complete": true,
+      "input_tokens": 5996,
+      "output_tokens": 1882
+    }
+  },
+  "59576894d9e7f98737533c80db295a2d8bad2dd1d0e8c8ec49905f9ec1bb7d8d": {
+    "request": {
+      "case": "net_019",
+      "budget": 4,
+      "model": "gpt-6.2-astra"
+    },
+    "response": {
+      "raw": "{\"patch\":[{\"tensor\":\"2.weight\",\"index\":[6,28],\"old\":-4.9786529541015625,\"new\":20.0},{\"tensor\":\"2.weight\",\"index\":[7,28],\"old\":-1.671404480934143,\"new\":20.0},{\"tensor\":\"2.weight\",\"index\":[8,28],\"old\":-2.3931663036346436,\"new\":20.0},{\"tensor\":\"2.weight\",\"index\":[2,16],\"old\":-3.3658456802368164,\"new\":20.0}]}",
+      "seconds": 15.804120158001751,
+      "usd": 0.084834,
+      "stop": "completed",
+      "complete": true,
+      "input_tokens": 5996,
+      "output_tokens": 622
+    }
+  },
+  "97dcaaa5dabfcabe4db2f78a29a7580d75164bfd51d3806b9cb31fc9c1a8d664": {
+    "request": {
+      "case": "net_019",
+      "budget": 8,
+      "model": "gpt-6.2-astra"
+    },
+    "response": {
+      "raw": "{\"patch\":[{\"tensor\":\"0.bias\",\"index\":[9],\"old\":-3.006767511367798,\"new\":-20},{\"tensor\":\"0.bias\",\"index\":[12],\"old\":-3.3539059162139893,\"new\":-20},{\"tensor\":\"0.bias\",\"index\":[15],\"old\":-2.486971139907837,\"new\":-20},{\"tensor\":\"0.bias\",\"index\":[16],\"old\":-2.534710168838501,\"new\":-20},{\"tensor\":\"0.bias\",\"index\":[24],\"old\":-2.1417076587677,\"new\":-20},{\"tensor\":\"0.bias\",\"index\":[26],\"old\":-2.260047435760498,\"new\":-20},{\"tensor\":\"0.bias\",\"index\":[28],\"old\":-3.149545669555664,\"new\":-20},{\"tensor\":\"0.bias\",\"index\":[29],\"old\":-2.722360134124756,\"new\":-20}]}",
+      "seconds": 36.10029728700101,
+      "usd": 0.115474,
+      "stop": "completed",
+      "complete": true,
+      "input_tokens": 5996,
+      "output_tokens": 1388
+    }
+  }
+}

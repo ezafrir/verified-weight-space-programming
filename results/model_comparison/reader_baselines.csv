@@ -1,0 +1,6 @@
+method,networks,healthy_networks,faulty_networks,verified_claims,contradicted_claims,inconclusive_claims,claim_accuracy,checker_coverage,faults_detected,fault_detection_rate,exact_planted_matches,verified_nonplanted_diagnoses,false_alarms_on_healthy,false_healthy_on_faulty,ungated_unsupported_edit_requests,gated_unsupported_edit_authorizations,deferred,reader_queries
+always_follows,21,3,18,3,18,0,0.14285714285714285,1.0,0,0.0,0,0,0,18,0,0,18,0
+weight_norm,21,3,18,3,18,0,0.14285714285714285,1.0,1,0.05555555555555555,1,0,1,14,4,0,18,0
+weight_norm_bias,21,3,18,13,8,0,0.6190476190476191,1.0,11,0.6111111111111112,11,0,1,7,1,0,8,0
+blackbox_16,21,3,18,11,10,0,0.5238095238095238,1.0,8,0.4444444444444444,8,0,0,10,0,0,10,336
+blackbox_sample,21,3,18,18,3,0,0.8571428571428571,1.0,15,0.8333333333333334,14,1,0,3,0,0,3,5376

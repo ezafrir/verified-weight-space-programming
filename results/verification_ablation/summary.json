@@ -1,0 +1,122 @@
+{
+  "add_six": {
+    "valid_candidate": {
+      "proposals": 12,
+      "accepted": 12,
+      "harmful_accepted": 3,
+      "regressions": 1092,
+      "safe_rejected": 0
+    },
+    "accuracy_gain": {
+      "proposals": 12,
+      "accepted": 9,
+      "harmful_accepted": 0,
+      "regressions": 0,
+      "safe_rejected": 0
+    },
+    "target_only_accept": {
+      "proposals": 12,
+      "accepted": 12,
+      "harmful_accepted": 3,
+      "regressions": 1092,
+      "safe_rejected": 0
+    },
+    "full_gate": {
+      "proposals": 12,
+      "accepted": 9,
+      "harmful_accepted": 0,
+      "regressions": 0,
+      "safe_rejected": 0
+    }
+  },
+  "model": {
+    "valid_candidate": {
+      "proposals": 39,
+      "accepted": 29,
+      "harmful_accepted": 10,
+      "regressions": 1167,
+      "safe_rejected": 0
+    },
+    "accuracy_gain": {
+      "proposals": 39,
+      "accepted": 24,
+      "harmful_accepted": 5,
+      "regressions": 395,
+      "safe_rejected": 0
+    },
+    "target_only_accept": {
+      "proposals": 39,
+      "accepted": 19,
+      "harmful_accepted": 0,
+      "regressions": 0,
+      "safe_rejected": 0
+    },
+    "full_gate": {
+      "proposals": 39,
+      "accepted": 19,
+      "harmful_accepted": 0,
+      "regressions": 0,
+      "safe_rejected": 0
+    }
+  },
+  "overshoot": {
+    "valid_candidate": {
+      "proposals": 12,
+      "accepted": 12,
+      "harmful_accepted": 12,
+      "regressions": 4397,
+      "safe_rejected": 0
+    },
+    "accuracy_gain": {
+      "proposals": 12,
+      "accepted": 5,
+      "harmful_accepted": 5,
+      "regressions": 1255,
+      "safe_rejected": 0
+    },
+    "target_only_accept": {
+      "proposals": 12,
+      "accepted": 12,
+      "harmful_accepted": 12,
+      "regressions": 4397,
+      "safe_rejected": 0
+    },
+    "full_gate": {
+      "proposals": 12,
+      "accepted": 0,
+      "harmful_accepted": 0,
+      "regressions": 0,
+      "safe_rejected": 0
+    }
+  },
+  "restore_parent": {
+    "valid_candidate": {
+      "proposals": 12,
+      "accepted": 12,
+      "harmful_accepted": 0,
+      "regressions": 0,
+      "safe_rejected": 0
+    },
+    "accuracy_gain": {
+      "proposals": 12,
+      "accepted": 12,
+      "harmful_accepted": 0,
+      "regressions": 0,
+      "safe_rejected": 0
+    },
+    "target_only_accept": {
+      "proposals": 12,
+      "accepted": 12,
+      "harmful_accepted": 0,
+      "regressions": 0,
+      "safe_rejected": 0
+    },
+    "full_gate": {
+      "proposals": 12,
+      "accepted": 12,
+      "harmful_accepted": 0,
+      "regressions": 0,
+      "safe_rejected": 0
+    }
+  }
+}

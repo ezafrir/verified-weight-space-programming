@@ -1,0 +1,10 @@
+{
+  "wall_seconds": 22.805033571000024,
+  "peak_rss_mib": 320.27734375,
+  "torch": "2.10.0+cpu",
+  "numpy": "2.3.5",
+  "python": "3.13.5",
+  "device": "cpu",
+  "threads": 1,
+  "api_calls": 0
+}

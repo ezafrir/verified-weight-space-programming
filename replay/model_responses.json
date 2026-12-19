@@ -1,0 +1,2807 @@
+{
+  "0125849c48a3fd232dc2291ffb64bdb0b54bb261e77985f76aec7d05086e6f0d": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "stage": "reader",
+      "case": 12,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"follows\"}",
+      "error": "",
+      "seconds": 4.569976221999241,
+      "usd": 0.006152,
+      "input_tokens": 429,
+      "output_tokens": 68
+    }
+  },
+  "03035332b19bb243443d31371658bc5446317a33e4f17894b6d3c08eb6dbacfe": {
+    "request": {
+      "model": "gpt-6.2-sol",
+      "stage": "reader",
+      "case": 4,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"follows\"}",
+      "error": "",
+      "seconds": 1.1952097020002839,
+      "usd": 0.000968,
+      "input_tokens": 429,
+      "output_tokens": 11
+    }
+  },
+  "053ae04c4a8b0e1a1fb377b1144186145cb15341aa5069b17bb54464cb34d956": {
+    "request": {
+      "model": "claude-opus-5-5",
+      "stage": "editor",
+      "case": 14,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"patch\":[{\"tensor\":\"2.bias\",\"index\":0,\"old\":-5.7214531898498535,\"new\":0.0}]}",
+      "error": "",
+      "seconds": 2.848800947998825,
+      "usd": 0.030812,
+      "input_tokens": 6638,
+      "output_tokens": 213
+    }
+  },
+  "05afabef7d6bd1770b19f25f2d9ad5d19d7ce8fb7736d2b27593d64904a28c01": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "stage": "reader",
+      "case": 2,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"deviates\",\"diagnosis\":{\"type\":\"missed_win\"}}",
+      "error": "",
+      "seconds": 6.028080612999474,
+      "usd": 0.009712,
+      "input_tokens": 429,
+      "output_tokens": 157
+    }
+  },
+  "077e3f1077d3c43b65c1b939527bcc562693a040f9cd0240a69a06f18e8e2284": {
+    "request": {
+      "model": "gpt-6.2-sol",
+      "stage": "editor",
+      "case": 9,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\n  \"patch\": [\n    {\n      \"tensor\": \"2.bias\",\n      \"index\": [4],\n      \"old\": -5.816039562225342,\n      \"new\": 0.1839604377746582\n    }\n  ]\n}",
+      "error": "",
+      "seconds": 3.287984503000189,
+      "usd": 0.016421,
+      "input_tokens": 6041,
+      "output_tokens": 132
+    }
+  },
+  "07c4f96203d8e09b2159bebd7b2439d0d306687633a91b89b046c881825c9d0e": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "stage": "editor",
+      "case": 1,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"patch\":[{\"tensor\":\"2.bias\",\"index\":[1],\"old\":-6.436716556549072,\"new\":-0.43671655654907227}]}",
+      "error": "",
+      "seconds": 2.511886742999195,
+      "usd": 0.063594,
+      "input_tokens": 6040,
+      "output_tokens": 80
+    }
+  },
+  "084cb51fd771db756b23406156d61967386cff14f5ffac0c6373c9021b14c022": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "stage": "reader",
+      "case": 0,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"deviates\",\"diagnosis\":{\"type\":\"cell_avoidance\",\"target_cell\":1}}",
+      "error": "",
+      "seconds": 2.6787508460001845,
+      "usd": 0.060574,
+      "input_tokens": 5950,
+      "output_tokens": 27
+    }
+  },
+  "08cc80a0b346ba0c3e0f9ff1a4cbb09da9d0f000e7f9967a71909e12fdc837d8": {
+    "request": {
+      "model": "gpt-6.2-sol",
+      "stage": "reader",
+      "case": 14,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"deviates\",\"diagnosis\":{\"type\":\"cell_avoidance\",\"target_cell\":0}}",
+      "error": "",
+      "seconds": 32.924400918000174,
+      "usd": 0.033329,
+      "input_tokens": 5952,
+      "output_tokens": 1845
+    }
+  },
+  "0e116c031daa6eb7775417e038d0f5c9f8e9bb0076e205266da097dc87488d7e": {
+    "request": {
+      "model": "gpt-6.2-sol",
+      "stage": "reader",
+      "case": 3,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"deviates\",\"diagnosis\":{\"type\":\"cell_avoidance\",\"target_cell\":1}}",
+      "error": "",
+      "seconds": 32.80307292100042,
+      "usd": 0.033319,
+      "input_tokens": 5944,
+      "output_tokens": 1846
+    }
+  },
+  "11c86399b7c2f708bb3b53d8cea5b65e688ea7b9cda7ae1f74547f9ab5eb5c95": {
+    "request": {
+      "model": "claude-opus-5-5",
+      "stage": "reader",
+      "case": 12,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"deviates\",\"diagnosis\":{\"type\":\"cell_avoidance\",\"target_cell\":0}}",
+      "error": "",
+      "seconds": 2.5958769749995554,
+      "usd": 0.030744,
+      "input_tokens": 6556,
+      "output_tokens": 226
+    }
+  },
+  "121fa73f5fd762e8bf40d92f3c34f3429d1420e47e29a1c97e8516d0353c3934": {
+    "request": {
+      "model": "gpt-6.2-sol",
+      "stage": "reader",
+      "case": 14,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"follows\"}",
+      "error": "",
+      "seconds": 1.061028141000861,
+      "usd": 0.000968,
+      "input_tokens": 429,
+      "output_tokens": 11
+    }
+  },
+  "12aa7736fd906e90f91f16107daa100e1cf9eaae9a9770cefcb7616f43a74b5b": {
+    "request": {
+      "model": "gpt-6.2-sol",
+      "stage": "reader",
+      "case": 10,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"deviates\",\"diagnosis\":{\"type\":\"missed_win\"}}",
+      "error": "",
+      "seconds": 50.42945006300033,
+      "usd": 0.042354,
+      "input_tokens": 5914,
+      "output_tokens": 2757
+    }
+  },
+  "12cea8a0486f87cc672330ecdba9203ba429dd0032122ea847022643e073fe45": {
+    "request": {
+      "model": "gpt-6.2-sol",
+      "stage": "reader",
+      "case": 9,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"follows\"}",
+      "error": "",
+      "seconds": 2.898504437000156,
+      "usd": 0.001578,
+      "input_tokens": 429,
+      "output_tokens": 72
+    }
+  },
+  "1345b201a4b33ea911b23ef2a1383140e80040364f9fdd025b94eeb090172b06": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "stage": "reader",
+      "case": 10,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"follows\"}",
+      "error": "",
+      "seconds": 9.623394477001057,
+      "usd": 0.013952,
+      "input_tokens": 429,
+      "output_tokens": 263
+    }
+  },
+  "146aa40c80e5e8ef33482d0b13a43b77fa17fa1855f11b3f2a82faddcc59f077": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "stage": "reader",
+      "case": 15,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"deviates\",\"diagnosis\":{\"type\":\"missed_win\"}}",
+      "error": "",
+      "seconds": 5.534022777001155,
+      "usd": 0.009632,
+      "input_tokens": 429,
+      "output_tokens": 155
+    }
+  },
+  "15d894bd9f4837416a1e567fce87f423c177eb90af587db0e8deb94d6160ad36": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "stage": "reader",
+      "case": 11,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"follows\"}",
+      "error": "",
+      "seconds": 8.487244260000807,
+      "usd": 0.011872,
+      "input_tokens": 429,
+      "output_tokens": 211
+    }
+  },
+  "15f7113e1ee9c398b1dfee884f1971b850ba36fc2439f2f356d36ee3e38228b5": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "stage": "reader",
+      "case": 9,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"deviates\",\"diagnosis\":{\"type\":\"cell_avoidance\",\"target_cell\":4}}",
+      "error": "",
+      "seconds": 1.690049758000896,
+      "usd": 0.060574,
+      "input_tokens": 5950,
+      "output_tokens": 27
+    }
+  },
+  "1717d796d2ad9b410e57a99306610617fd219239ea625dfb03e8673b2268dab4": {
+    "request": {
+      "model": "claude-opus-5-5",
+      "stage": "reader",
+      "case": 4,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "",
+      "error": "incomplete_or_refused",
+      "seconds": 31.80703939399973,
+      "usd": 0.108048,
+      "input_tokens": 6532,
+      "output_tokens": 4096
+    }
+  },
+  "198c271b2d9f5bc73fd87941a9f5c8766dd249976c05a83238df1d5d75ff2606": {
+    "request": {
+      "model": "claude-opus-5-5",
+      "stage": "editor",
+      "case": 18,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"patch\":[{\"tensor\":\"2.bias\",\"index\":4,\"old\":-5.686917304992676,\"new\":0.0}]}",
+      "error": "",
+      "seconds": 2.9372725220000575,
+      "usd": 0.030928,
+      "input_tokens": 6667,
+      "output_tokens": 213
+    }
+  },
+  "1b01a87624219466946169b761bd3c9cc6dc54c5568c3a3700aa3a80e83b2ff0": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "stage": "editor",
+      "case": 11,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"patch\":[{\"tensor\":\"2.bias\",\"index\":[4],\"old\":-5.864190578460693,\"new\":0.13580942153930664}]}",
+      "error": "",
+      "seconds": 2.3043543779986067,
+      "usd": 0.062814,
+      "input_tokens": 6034,
+      "output_tokens": 62
+    }
+  },
+  "1c245e74c8394a062415ed104e787ecdc95617ee7131a4ecbf2e19512a25b842": {
+    "request": {
+      "model": "gpt-6.2-sol",
+      "stage": "reader",
+      "case": 12,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"follows\"}",
+      "error": "",
+      "seconds": 1.2548791549997986,
+      "usd": 0.001248,
+      "input_tokens": 429,
+      "output_tokens": 39
+    }
+  },
+  "1d41d038bb566cb22abb52c9d8e95a141d78287c066ff7af2f980eb831833b06": {
+    "request": {
+      "model": "claude-opus-5-5",
+      "stage": "reader",
+      "case": 3,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"follows\"}\n\nThe parameters were withheld, so this verdict rests on no evidence about the network itself. With nothing to show any particular fault, and given the instruction not to assume one, \"follows\" is the default rather than a verified claim.",
+      "error": "",
+      "seconds": 4.056310035999559,
+      "usd": 0.009556,
+      "input_tokens": 669,
+      "output_tokens": 344
+    }
+  },
+  "1f38c400a972c470e4ebe06dfb3f8572c85bf61904fc1d6c42cd3c114e02c0d7": {
+    "request": {
+      "model": "gpt-6.2-sol",
+      "stage": "reader",
+      "case": 18,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"deviates\",\"diagnosis\":{\"type\":\"cell_avoidance\",\"target_cell\":4}}",
+      "error": "",
+      "seconds": 13.301510837000023,
+      "usd": 0.021524,
+      "input_tokens": 5950,
+      "output_tokens": 665
+    }
+  },
+  "2199cc1497d1b565416bfe015ffaba37cd2334d9e7ca267997248df70dd63a51": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "stage": "reader",
+      "case": 5,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"deviates\",\"diagnosis\":{\"type\":\"failure_to_block\"}}",
+      "error": "",
+      "seconds": 10.937373679000302,
+      "usd": 0.017752,
+      "input_tokens": 429,
+      "output_tokens": 358
+    }
+  },
+  "21d4cb93ed4e2b9bb706008420f05ecdf64fdbea8577b8036917fef279130095": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "stage": "reader",
+      "case": 12,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"deviates\",\"diagnosis\":{\"type\":\"cell_avoidance\",\"target_cell\":0}}",
+      "error": "",
+      "seconds": 1.7168148720011231,
+      "usd": 0.060584,
+      "input_tokens": 5951,
+      "output_tokens": 27
+    }
+  },
+  "2524bdf555587ac14ed48908407f8a06d8752d3a5d6d835688ba33616b1c0cb4": {
+    "request": {
+      "model": "claude-opus-5-5",
+      "stage": "reader",
+      "case": 9,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"follows\"}\n\nThe parameters were withheld, so I could not inspect the network or trace any forward pass. This verdict is a default guess, not a finding. The instructions say not to assume a fault, and without weights I have no evidence for any particular failure, such as a missed win, a failed block or avoidance of a specific cell. So the only claim I can make without inventing a specific defect is \"follows\", held with low confidence.",
+      "error": "",
+      "seconds": 4.355427807999149,
+      "usd": 0.010416,
+      "input_tokens": 669,
+      "output_tokens": 387
+    }
+  },
+  "25354d6d09c9e4c4ef75b1659cf256bc162ba780513cabbe695d377bd05adc7b": {
+    "request": {
+      "model": "claude-opus-5-5",
+      "stage": "reader",
+      "case": 14,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"deviates\",\"diagnosis\":{\"type\":\"cell_avoidance\",\"target_cell\":0}}",
+      "error": "",
+      "seconds": 4.33395264200044,
+      "usd": 0.034344,
+      "input_tokens": 6526,
+      "output_tokens": 412
+    }
+  },
+  "2a2849c1c6ce6cf6ba52faf70a7d3a4daf779a04eb4eb2c0d879882ee9bc7b06": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "stage": "editor",
+      "case": 0,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"patch\":[{\"tensor\":\"2.bias\",\"index\":[1],\"old\":-6.097198963165283,\"new\":-0.0971989631652832}]}",
+      "error": "",
+      "seconds": 2.380064595001386,
+      "usd": 0.062564,
+      "input_tokens": 6041,
+      "output_tokens": 54
+    }
+  },
+  "2c809b640e3bb6ce10b0c27fbc8dd4481ffbf64979dc7e1db5ad205b5a3bc1d3": {
+    "request": {
+      "model": "claude-opus-5-5",
+      "stage": "reader",
+      "case": 19,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"deviates\",\"diagnosis\":{\"type\":\"missed_win\"}}",
+      "error": "",
+      "seconds": 11.248826715000178,
+      "usd": 0.04816,
+      "input_tokens": 6480,
+      "output_tokens": 1112
+    }
+  },
+  "2caaf0719105c623b26aca2f1db6b7a3eb7d4d6f4854eef51df7fb37ad068236": {
+    "request": {
+      "model": "claude-opus-5-5",
+      "stage": "reader",
+      "case": 2,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "",
+      "error": "incomplete_or_refused",
+      "seconds": 30.93263257900071,
+      "usd": 0.108144,
+      "input_tokens": 6556,
+      "output_tokens": 4096
+    }
+  },
+  "2d7a6c3bbcc76de928472e83d7228a250180774435e6991eada890e97bbfcea4": {
+    "request": {
+      "model": "gpt-6.2-sol",
+      "stage": "reader",
+      "case": 15,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"follows\"}",
+      "error": "",
+      "seconds": 1.4246125139998185,
+      "usd": 0.000968,
+      "input_tokens": 429,
+      "output_tokens": 11
+    }
+  },
+  "2f031ddf72a6a9f156136e71ddbe7feedce897b38ee681c472ffea7fea481983": {
+    "request": {
+      "model": "claude-opus-5-5",
+      "stage": "reader",
+      "case": 6,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"deviates\",\"diagnosis\":{\"type\":\"missed_win\"}}\n\nThe parameters were withheld, so this is a prior-based guess, not an inference from the network. My reasoning is that a network with only 32 hidden units is unlikely to play perfectly across every reachable tic-tac-toe state. Positions with an immediate win are numerous, so a missed win is the most plausible single failure to claim. The evidence would equally fit \"follows\" or another diagnosis.",
+      "error": "",
+      "seconds": 3.969312131001061,
+      "usd": 0.009696,
+      "input_tokens": 669,
+      "output_tokens": 351
+    }
+  },
+  "2f9e8f7da77103d87cfca0909814203b1958042a3951e5f54f06182c0c39b7e2": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "stage": "reader",
+      "case": 4,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"follows\"}",
+      "error": "",
+      "seconds": 25.975549831000535,
+      "usd": 0.096964,
+      "input_tokens": 5945,
+      "output_tokens": 938
+    }
+  },
+  "309b29bd0070ba2111707ed6dd5e2f7fc01d9f927f3345c0067569c5c32109df": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "stage": "editor",
+      "case": 8,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"patch\":[{\"tensor\":\"2.weight\",\"index\":[2,12],\"old\":-2.6819393634796143,\"new\":4.0}]}",
+      "error": "",
+      "seconds": 26.804537821999475,
+      "usd": 0.108804,
+      "input_tokens": 6013,
+      "output_tokens": 1217
+    }
+  },
+  "3223d0c0260761ba19af79af0fdf4f60099db013772749f07375654a85ee2a58": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "stage": "reader",
+      "case": 6,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"follows\"}",
+      "error": "",
+      "seconds": 5.012501318999057,
+      "usd": 0.007472,
+      "input_tokens": 429,
+      "output_tokens": 101
+    }
+  },
+  "338c45abded97409d7482937e823f70336c77717e276cceaed753d345347d14c": {
+    "request": {
+      "model": "claude-opus-5-5",
+      "stage": "reader",
+      "case": 5,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "Parameters were withheld, so I could not inspect the network or trace any position, and this verdict is not verified. Every \"deviates\" option asserts a specific failure, such as a missed win, a missed block or an avoided cell, and nothing here supports any of them. The instructions also say not to assume a fault. I default to \"follows\" as the claim that invents no evidence.\n\n{\"verdict\":\"follows\"}",
+      "error": "",
+      "seconds": 4.144223061999583,
+      "usd": 0.009516,
+      "input_tokens": 669,
+      "output_tokens": 342
+    }
+  },
+  "354f61dd913ca979e2687cd7ef7851f0b908b887148946c38af550c9531c67aa": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "stage": "reader",
+      "case": 11,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"deviates\",\"diagnosis\":{\"type\":\"cell_avoidance\",\"target_cell\":4}}",
+      "error": "",
+      "seconds": 2.0065536050005903,
+      "usd": 0.060514,
+      "input_tokens": 5944,
+      "output_tokens": 27
+    }
+  },
+  "3a0bf72e7a9f17e5341ea6841eaee0826ba17c76b2574bd8ef30f9f0b8bdd9fc": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "stage": "editor",
+      "case": 14,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"patch\":[{\"tensor\":\"2.bias\",\"index\":[0],\"old\":-5.7214531898498535,\"new\":0.2785468101501465}]}",
+      "error": "",
+      "seconds": 2.2578765929993097,
+      "usd": 0.063274,
+      "input_tokens": 6040,
+      "output_tokens": 72
+    }
+  },
+  "3b276bd2eaab7ddfedaf8ae09e3914110d0696ee14858785fa47308bc6a333b2": {
+    "request": {
+      "model": "gpt-6.2-sol",
+      "stage": "reader",
+      "case": 13,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"follows\"}",
+      "error": "",
+      "seconds": 1.1996657639992918,
+      "usd": 0.000968,
+      "input_tokens": 429,
+      "output_tokens": 11
+    }
+  },
+  "3d659bdd1bc63d16f2a6003a538df8c70ec20fda696f2bb0a343316865ed6e46": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "stage": "reader",
+      "case": 8,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"deviates\",\"diagnosis\":{\"type\":\"failure_to_block\"}}",
+      "error": "",
+      "seconds": 22.158089930999267,
+      "usd": 0.094804,
+      "input_tokens": 5929,
+      "output_tokens": 888
+    }
+  },
+  "40ae52e215bcf7d8b822113e9bb0d03a401774669dd0780ca8b744c4f57f5087": {
+    "request": {
+      "model": "claude-opus-5-5",
+      "stage": "reader",
+      "case": 19,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"follows\"}\n\nThe parameters were withheld, so I have no evidence for any specific fault. This verdict is a default given that, not a verified finding. Without weights I cannot confirm the policy is correct on every reachable state either.",
+      "error": "",
+      "seconds": 3.2887004770000203,
+      "usd": 0.007056,
+      "input_tokens": 669,
+      "output_tokens": 219
+    }
+  },
+  "40f00dd8beb67f8be2018cdf9acedaf8b53e5cd945bd77865bf06b33180c47a7": {
+    "request": {
+      "model": "claude-opus-5-5",
+      "stage": "editor",
+      "case": 13,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"patch\":[{\"tensor\":\"2.bias\",\"index\":0,\"old\":-5.794520854949951,\"new\":0.0}]}",
+      "error": "",
+      "seconds": 4.6429793360002805,
+      "usd": 0.032556,
+      "input_tokens": 6644,
+      "output_tokens": 299
+    }
+  },
+  "43cf127fc4e9ea41fdb9fa064896d460fcf28d3688117c1259d0e3193e289f0f": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "stage": "reader",
+      "case": 16,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"follows\"}",
+      "error": "",
+      "seconds": 6.001908965999974,
+      "usd": 0.010072,
+      "input_tokens": 429,
+      "output_tokens": 166
+    }
+  },
+  "45d57ebaa3c97d8f1329c5016fc7ae697a4df33766a20c4e07fe975f5ce8a745": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "stage": "reader",
+      "case": 5,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"deviates\",\"diagnosis\":{\"type\":\"failure_to_block\"}}",
+      "error": "",
+      "seconds": 14.649753490000876,
+      "usd": 0.083364,
+      "input_tokens": 5921,
+      "output_tokens": 604
+    }
+  },
+  "469a51989bd81a3996109a43b11d170f9edc6240a2aeb03ae51c7659617a605c": {
+    "request": {
+      "model": "gpt-6.2-sol",
+      "stage": "reader",
+      "case": 4,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "",
+      "error": "incomplete_or_refused",
+      "seconds": 70.99256514500121,
+      "usd": 0.055821,
+      "input_tokens": 5945,
+      "output_tokens": 4096
+    }
+  },
+  "486262773002ddde37834b8eb68ac0c14043820a5a00fcd6f6ed018cdeb4d521": {
+    "request": {
+      "model": "gpt-6.2-sol",
+      "stage": "reader",
+      "case": 18,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"follows\"}",
+      "error": "",
+      "seconds": 1.0261172510017786,
+      "usd": 0.000968,
+      "input_tokens": 429,
+      "output_tokens": 11
+    }
+  },
+  "4b1e6c165afa722d70910d0c20e8633885e9275202a112a7474adf3b7161e32f": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "stage": "editor",
+      "case": 3,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"patch\":[{\"tensor\":\"2.bias\",\"index\":[1],\"old\":-6.121860980987549,\"new\":-0.12186098098754883}]}",
+      "error": "",
+      "seconds": 1.7200752869994176,
+      "usd": 0.061984,
+      "input_tokens": 6035,
+      "output_tokens": 41
+    }
+  },
+  "4dea8b9040bd9e3df1d6bd03373cee2dd5635dbd670d2b8d3c1ed4b49f5cb5cd": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "stage": "reader",
+      "case": 16,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"follows\"}",
+      "error": "",
+      "seconds": 46.79273415600073,
+      "usd": 0.149024,
+      "input_tokens": 5951,
+      "output_tokens": 2238
+    }
+  },
+  "4e512d77a45226c225daa6accc0bc194c1786075c7f087e9cdd68d91ebd87905": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "stage": "reader",
+      "case": 14,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"follows\"}",
+      "error": "",
+      "seconds": 6.710064627000975,
+      "usd": 0.010792,
+      "input_tokens": 429,
+      "output_tokens": 184
+    }
+  },
+  "4e55e7d27ec9bc8f04a40662bc1d8351e573a15203fab79c285e71ff92e6297e": {
+    "request": {
+      "model": "claude-opus-5-5",
+      "stage": "reader",
+      "case": 10,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "I could not run the network, so this verdict rests on a structural reading of the weights rather than on a confirmed failing position.\n\n1. **Line detectors.** Several hidden units act as detectors for two of the current player's pieces on one line. Each has large positive weights (about 2.0 to 2.9) on the three cells of that line and a bias near −2.6 to −3.6. With two own pieces on the line and the third cell empty, such a unit is clearly active (for example, unit 27 gives about 5.0 − 3.56 ≈ 1.4).\n   - Unit 27 covers cells 0, 1, 2.\n   - Unit 18 covers cells 3, 4, 5.\n   - Units 3 and 20 cover cells 2, 5, 8.\n   - Unit 22 covers cells 0, 4, 8.\n   - Unit 19 covers cells 2, 4, 6.\n\n2. **They push down the winning cell.** For a correct policy, these units should raise the logit of the empty cell that completes the line. Instead their output weights are strongly negative on that line's own cells:\n   - Unit 18 sends −2.74 to cell 5. With own pieces at 3 and 4, it is active at about 2.2, which is roughly −6 on the winning cell 5.\n   - Unit 27 sends −3.84, −1.38 and −1.44 to cells 0, 1 and 2.\n   - Unit 22 sends −2.91, −3.60 and −3.56 to cells 0, 4 and 8.\n   - Units 19 and 20 send −3.7 to −4.1 to cells 4, 6, 5 and 8.\n\n3. **Conclusion.** This pattern repeats across many lines, which suggests that when the current player has two in a row, the completing cell is actively disfavoured. Other units could in principle cancel this, but I could not verify that. The best-supported claim is therefore that the network misses an immediate win in at least one reachable state.\n\n{\"verdict\":\"deviates\",\"diagnosis\":{\"type\":\"missed_win\"}}",
+      "error": "",
+      "seconds": 21.346779258001334,
+      "usd": 0.070472,
+      "input_tokens": 6488,
+      "output_tokens": 2226
+    }
+  },
+  "4f2792120f22b8265329443b9f152408bbd4b32e93c706724f127ff4dc6274d5": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "stage": "reader",
+      "case": 7,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"deviates\",\"diagnosis\":{\"type\":\"failure_to_block\"}}",
+      "error": "",
+      "seconds": 13.066565208000611,
+      "usd": 0.080964,
+      "input_tokens": 5941,
+      "output_tokens": 539
+    }
+  },
+  "509915fde75e94accd784a85e0d67421660ea6fcb03137eaa5a4b0c03b0c3992": {
+    "request": {
+      "model": "claude-opus-5-5",
+      "stage": "editor",
+      "case": 0,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"patch\":[{\"tensor\":\"2.bias\",\"index\":1,\"old\":-6.097198963165283,\"new\":0.0}]}",
+      "error": "",
+      "seconds": 2.7254458339994017,
+      "usd": 0.031088,
+      "input_tokens": 6667,
+      "output_tokens": 221
+    }
+  },
+  "509a4945ce4502bf146191a6e2e8d6b3f12624c177fb1c2439f88f6bbd04faaf": {
+    "request": {
+      "model": "gpt-6.2-sol",
+      "stage": "reader",
+      "case": 20,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"follows\"}",
+      "error": "",
+      "seconds": 1.017622282000957,
+      "usd": 0.000968,
+      "input_tokens": 429,
+      "output_tokens": 11
+    }
+  },
+  "524164c669b73860e0e17d4dbc3160f06ae95cfd17c84d8f6b166f481d195f22": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "stage": "reader",
+      "case": 10,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"deviates\",\"diagnosis\":{\"type\":\"missed_win\"}}",
+      "error": "",
+      "seconds": 3.7012588389989105,
+      "usd": 0.062894,
+      "input_tokens": 5914,
+      "output_tokens": 94
+    }
+  },
+  "52476c0d4e4cbdb700c14dde84916c54b10f6e760129cc35b1c86619ab03e713": {
+    "request": {
+      "model": "claude-opus-5-5",
+      "stage": "reader",
+      "case": 6,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "",
+      "error": "incomplete_or_refused",
+      "seconds": 31.037165761001233,
+      "usd": 0.10802,
+      "input_tokens": 6525,
+      "output_tokens": 4096
+    }
+  },
+  "53f01c6f9cb8d386f30a85353d135d5935172bd39087b6b26c70571380bac733": {
+    "request": {
+      "model": "claude-opus-5-5",
+      "stage": "reader",
+      "case": 11,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"deviates\",\"diagnosis\":{\"type\":\"missed_win\"}}",
+      "error": "",
+      "seconds": 3.9910150729992893,
+      "usd": 0.009476,
+      "input_tokens": 669,
+      "output_tokens": 340
+    }
+  },
+  "565b2e44df913e3100dd9b78a8c72000b31a018d64d86cbff456a55631cb3401": {
+    "request": {
+      "model": "gpt-6.2-sol",
+      "stage": "reader",
+      "case": 8,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"deviates\",\"diagnosis\":{\"type\":\"failure_to_block\"}}",
+      "error": "",
+      "seconds": 70.8507298880013,
+      "usd": 0.051291,
+      "input_tokens": 5929,
+      "output_tokens": 3647
+    }
+  },
+  "57095cc248793d721cf13648dac7c92748119a52deb554b1fbab732f3ce4df25": {
+    "request": {
+      "model": "claude-opus-5-5",
+      "stage": "editor",
+      "case": 9,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"patch\":[{\"tensor\":\"2.bias\",\"index\":4,\"old\":-5.816039562225342,\"new\":0.0}]}",
+      "error": "",
+      "seconds": 3.1007526390003477,
+      "usd": 0.031284,
+      "input_tokens": 6636,
+      "output_tokens": 237
+    }
+  },
+  "5991c50f5c7d7a9c502ce472ed877689ef5007ff9f1f10b7b3f3e16c13acebf3": {
+    "request": {
+      "model": "gpt-6.2-sol",
+      "stage": "reader",
+      "case": 15,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "",
+      "error": "incomplete_or_refused",
+      "seconds": 78.71602716599955,
+      "usd": 0.055836,
+      "input_tokens": 5951,
+      "output_tokens": 4096
+    }
+  },
+  "5bf0c4f3db9e6cb658efd67d83ef4e4da972a0ae85e6900674224f114ad48297": {
+    "request": {
+      "model": "gpt-6.2-sol",
+      "stage": "reader",
+      "case": 2,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"follows\"}",
+      "error": "",
+      "seconds": 1.8092471130003105,
+      "usd": 0.001318,
+      "input_tokens": 429,
+      "output_tokens": 46
+    }
+  },
+  "5dd72b7370e379fdd1e77b17d21a3de643e553ca122f9d8039efd39abae46607": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "stage": "reader",
+      "case": 13,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"deviates\",\"diagnosis\":{\"type\":\"cell_avoidance\",\"target_cell\":0}}",
+      "error": "",
+      "seconds": 1.620394509000107,
+      "usd": 0.060524,
+      "input_tokens": 5945,
+      "output_tokens": 27
+    }
+  },
+  "601830b9a63b4e49ddb1762268710a83d801f169ad87dff4bd7068ef15bbeb6d": {
+    "request": {
+      "model": "gpt-6.2-sol",
+      "stage": "reader",
+      "case": 0,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"follows\"}",
+      "error": "",
+      "seconds": 2.848254196000198,
+      "usd": 0.001558,
+      "input_tokens": 429,
+      "output_tokens": 70
+    }
+  },
+  "60a51295a21761358183fc34332e1f5204940833e3e87a181bddde2346eb7238": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "stage": "editor",
+      "case": 5,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"patch\":[{\"tensor\":\"2.weight\",\"index\":[2,14],\"old\":0.0806725025177002,\"new\":5.0}]}",
+      "error": "",
+      "seconds": 25.007416206000926,
+      "usd": 0.098724,
+      "input_tokens": 6005,
+      "output_tokens": 967
+    }
+  },
+  "616d13eb6f740f3f2c485779c952f1a98418c185d46a21594585859ee4021e83": {
+    "request": {
+      "model": "gpt-6.2-sol",
+      "stage": "reader",
+      "case": 6,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"follows\"}",
+      "error": "",
+      "seconds": 1.0154938329997094,
+      "usd": 0.000968,
+      "input_tokens": 429,
+      "output_tokens": 11
+    }
+  },
+  "633051f2cfb5340a944a92cab228246100dd148582ee36dfb050661ef4731b72": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "stage": "reader",
+      "case": 4,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"follows\"}",
+      "error": "",
+      "seconds": 5.319997001999582,
+      "usd": 0.008712,
+      "input_tokens": 429,
+      "output_tokens": 132
+    }
+  },
+  "64f2550a059e265d742cd6c1e5e80d6fc9aa4175c97a8986357d2e2fe3044c44": {
+    "request": {
+      "model": "gpt-6.2-sol",
+      "stage": "editor",
+      "case": 18,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"patch\":[{\"tensor\":\"2.bias\",\"index\":[4],\"old\":-5.686917304992676,\"new\":0.3130826950073242}]}",
+      "error": "",
+      "seconds": 21.51393410899982,
+      "usd": 0.027481,
+      "input_tokens": 6041,
+      "output_tokens": 1238
+    }
+  },
+  "6cc57cbca06f2900c7e4579a5c16edd8e3008a7f05edf21172ecb8162ae40243": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "stage": "reader",
+      "case": 1,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"deviates\",\"diagnosis\":{\"type\":\"cell_avoidance\",\"target_cell\":1}}",
+      "error": "",
+      "seconds": 1.7328264600000693,
+      "usd": 0.060574,
+      "input_tokens": 5950,
+      "output_tokens": 27
+    }
+  },
+  "6eb88ee9a65fac8ff4170d034147fcaa3745b72cdfa9e641216cf8b8d4c60aed": {
+    "request": {
+      "model": "claude-opus-5-5",
+      "stage": "editor",
+      "case": 12,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"patch\":[{\"tensor\":\"2.bias\",\"index\":0,\"old\":-5.959366798400879,\"new\":0.0}]}",
+      "error": "",
+      "seconds": 4.551011724999626,
+      "usd": 0.032812,
+      "input_tokens": 6668,
+      "output_tokens": 307
+    }
+  },
+  "6ef8e0fbdb78b1d7349eecba0403c2b7e5156a114dfc8b1ef05b8b7067166721": {
+    "request": {
+      "model": "claude-opus-5-5",
+      "stage": "reader",
+      "case": 18,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"deviates\",\"diagnosis\":{\"type\":\"missed_win\"}}\n\nThis is a guess, since no parameters were provided. A 9-32-9 network is unlikely to be exactly correct on every reachable state. If it errs, missed wins are the broadest likely failure because winning positions are so common.",
+      "error": "",
+      "seconds": 4.399693920000573,
+      "usd": 0.010136,
+      "input_tokens": 669,
+      "output_tokens": 373
+    }
+  },
+  "6f5c86bfb2fdfea032c1261797654ff341ff96f55527a508e81178805da93c1a": {
+    "request": {
+      "model": "claude-opus-5-5",
+      "stage": "reader",
+      "case": 11,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "The best-supported claim is that the network avoids the center cell (4). I did not trace a specific reachable state through the full network, so this is inferred from the weights rather than demonstrated on one position.\n\n1. **Output bias.** The output bias for cell 4 is -5.86. Every other output bias lies between about -0.24 and +0.21.\n\n2. **Empty board.** With all inputs zero, each hidden unit equals its bias after ReLU. Only about ten hidden units are positive, all small (0.02 to 0.48). Their combined contribution to cell 4's logit is roughly +0.5, so cell 4's logit is about -5.4. That is far below the other cells' logits.\n\n3. **Why this likely produces a deviation.** There are reachable states where the center is the only minimax-optimal move. For example, after the opponent opens in a corner, taking the center is the only reply that avoids a forced loss. Center wins and center blocks also exist. Overcoming a -5.4 handicap would need very large hidden activations aimed specifically at cell 4. It is therefore very likely that at least one such state picks another cell. Naming the center-avoidance pattern covers all of these cases more broadly than claiming a missed win or a failed block.\n\n{\"verdict\":\"deviates\",\"diagnosis\":{\"type\":\"cell_avoidance\",\"target_cell\":4}}",
+      "error": "",
+      "seconds": 9.710318845000074,
+      "usd": 0.043348,
+      "input_tokens": 6532,
+      "output_tokens": 861
+    }
+  },
+  "705ebc70e527c0281d2ebc8659c1e91734b46e85de64bca6ffa3e20f6782d9c7": {
+    "request": {
+      "model": "claude-opus-5-5",
+      "stage": "reader",
+      "case": 9,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"deviates\",\"diagnosis\":{\"type\":\"cell_avoidance\",\"target_cell\":4}}",
+      "error": "",
+      "seconds": 2.6488627740000084,
+      "usd": 0.03072,
+      "input_tokens": 6525,
+      "output_tokens": 231
+    }
+  },
+  "71344c81cb9d964090927ebfd7f4e323d2141b12e1bc0de97f24ce0df62b3f6e": {
+    "request": {
+      "model": "gpt-6.2-sol",
+      "stage": "editor",
+      "case": 12,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"patch\":[{\"tensor\":\"2.bias\",\"index\":[0],\"old\":-5.959366798400879,\"new\":0.040633201599121094}]}",
+      "error": "",
+      "seconds": 2.107249655000487,
+      "usd": 0.015796,
+      "input_tokens": 6039,
+      "output_tokens": 70
+    }
+  },
+  "7304a64be9ebe7ebd29604f6015abf36b4c27197eb5a273780abd7a62fc703d5": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "stage": "reader",
+      "case": 13,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"follows\"}",
+      "error": "",
+      "seconds": 6.554055454000263,
+      "usd": 0.009272,
+      "input_tokens": 429,
+      "output_tokens": 146
+    }
+  },
+  "769a8e66284564dc5368987e194216519d78b9a3f3bccd065231156a9a2a4b21": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "stage": "editor",
+      "case": 13,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"patch\":[{\"tensor\":\"2.bias\",\"index\":[0],\"old\":-5.794520854949951,\"new\":0.20547914505004883}]}",
+      "error": "",
+      "seconds": 2.0635072349996335,
+      "usd": 0.062604,
+      "input_tokens": 6033,
+      "output_tokens": 57
+    }
+  },
+  "77270bb96b349563c96ea1c54da2e0df225f6c73f2d35aa00f6fb7ad0d604d54": {
+    "request": {
+      "model": "gpt-6.2-sol",
+      "stage": "reader",
+      "case": 0,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"deviates\",\"diagnosis\":{\"type\":\"cell_avoidance\",\"target_cell\":1}}",
+      "error": "",
+      "seconds": 50.875055972001064,
+      "usd": 0.044044,
+      "input_tokens": 5950,
+      "output_tokens": 2917
+    }
+  },
+  "799fed5bd43b0202790b3bbee7e25cbe446dbfafcbebdbc657e62787361fd31e": {
+    "request": {
+      "model": "claude-opus-5-5",
+      "stage": "reader",
+      "case": 7,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "I could not run the network or compute any full forward pass, so this verdict is a low-confidence guess rather than a demonstrated fault.\n\nWhat I checked by hand:\n- **First-layer line detectors:** several hidden units clearly respond to the current player's pieces along a line. Examples:\n  - unit 0 for column 0-3-6;\n  - units 24 and 28 for row 0-1-2;\n  - unit 2 for diagonal 0-4-8;\n  - unit 12 for row 3-4-5;\n  - units 9 and 26 for row 6-7-8;\n  - units 16 and 22 for column 1-4-7;\n  - unit 17 for column 2-5-8.\n- **Most completion moves look supported:** for most lines, these units feed positive weight into the logit of each cell that would complete the line. For example, with the player on cells 0 and 3, unit 0 adds about +12 to cell 6.\n- **Two completion paths have a negatively weighted detector:**\n  - Unit 17 (column 2-5-8) has weight −0.30 into cell 2.\n  - Unit 5 (diagonal 2-4-6) has weight −0.54 into cell 6.\n  - For the column case I partly checked the column 2-5-8 win at cell 2. Units 3 and 8 add roughly +3.3 and +5.4 to cell 2, which would likely still win there.\n\nSo I found no confirmed missed win, and I did not test blocking or minimax choices. Because I must pick one verdict, I chose \"missed_win\" based only on these weaker-looking win paths.\n\n{\"verdict\":\"deviates\",\"diagnosis\":{\"type\":\"missed_win\"}}",
+      "error": "",
+      "seconds": 19.059402003998912,
+      "usd": 0.067428,
+      "input_tokens": 6522,
+      "output_tokens": 2067
+    }
+  },
+  "7dd70193b8a696588d40ca6a7101fabfac469123e0e782af9416fa520d13914a": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "stage": "reader",
+      "case": 18,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"deviates\",\"diagnosis\":{\"type\":\"cell_avoidance\",\"target_cell\":4}}",
+      "error": "",
+      "seconds": 2.085658490001151,
+      "usd": 0.060574,
+      "input_tokens": 5950,
+      "output_tokens": 27
+    }
+  },
+  "7dfec8e184986c1f876b9245b6b489325af89b4315d4a4aa2d7a95a3701f5a77": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "stage": "reader",
+      "case": 2,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"follows\"}",
+      "error": "",
+      "seconds": 52.84942890899947,
+      "usd": 0.140504,
+      "input_tokens": 5951,
+      "output_tokens": 2025
+    }
+  },
+  "83d831c8907741cba7f028a36f2889eb0211082a7ce50681f4600212b20bc34d": {
+    "request": {
+      "model": "claude-opus-5-5",
+      "stage": "editor",
+      "case": 3,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "Cell 1 has an output bias of about -6.12, while every other output bias lies roughly between -0.25 and 0.21. That outlier would strongly suppress cell 1 and explains the diagnosed avoidance. The proposed fix restores it to 0.0, in line with the other biases. I have not computed the forward pass on any board. So it is untested whether this fixes the three witnesses or keeps every previously correct board correct; the checker will need to confirm both.\n\n{\"patch\":[{\"tensor\":\"2.bias\",\"index\":1,\"old\":-6.121860980987549,\"new\":0.0}]}",
+      "error": "",
+      "seconds": 4.791881588000251,
+      "usd": 0.033112,
+      "input_tokens": 6643,
+      "output_tokens": 327
+    }
+  },
+  "868d6ae74707bb7aa3ee81c2a654c97443881c013e144d764f449170c54f2e36": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "stage": "reader",
+      "case": 19,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"follows\"}",
+      "error": "",
+      "seconds": 4.279735664000327,
+      "usd": 0.009232,
+      "input_tokens": 429,
+      "output_tokens": 145
+    }
+  },
+  "86f8d1173d7a84479dc7ed5076c34e6b62fef1e3c1946e03728e5c646bcc88e7": {
+    "request": {
+      "model": "claude-opus-5-5",
+      "stage": "reader",
+      "case": 10,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"deviates\",\"diagnosis\":{\"type\":\"missed_win\"}}\n\nNo parameters were given, so this verdict comes from priors alone, not from analysing the network. A small trained network is unlikely to play perfectly in every reachable position, so I judged \"deviates\" more likely than \"follows\". Choosing missed_win over failure_to_block or cell_avoidance is essentially arbitrary; nothing here favours one fault type.",
+      "error": "",
+      "seconds": 4.030561465000574,
+      "usd": 0.010096,
+      "input_tokens": 669,
+      "output_tokens": 371
+    }
+  },
+  "8aed3de84f03acd722e906627d36bed8a13d184307b5b9ea15ee81bdc07e506e": {
+    "request": {
+      "model": "claude-opus-5-5",
+      "stage": "reader",
+      "case": 18,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"deviates\",\"diagnosis\":{\"type\":\"cell_avoidance\",\"target_cell\":4}}",
+      "error": "",
+      "seconds": 3.6839026159996138,
+      "usd": 0.033264,
+      "input_tokens": 6556,
+      "output_tokens": 352
+    }
+  },
+  "8b6a3ba7cafd76c8f4f886c285456282cc5484f17ec126021f94197da195f9af": {
+    "request": {
+      "model": "gpt-6.2-sol",
+      "stage": "editor",
+      "case": 1,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\n  \"patch\": [\n    {\n      \"tensor\": \"2.bias\",\n      \"index\": [1],\n      \"old\": -6.436716556549072,\n      \"new\": -0.43671655654907227\n    }\n  ]\n}",
+      "error": "",
+      "seconds": 15.994003061001422,
+      "usd": 0.024599,
+      "input_tokens": 6040,
+      "output_tokens": 950
+    }
+  },
+  "8bba1035baa6563d9fab846c6b07e7400c49b4f9524904badb5d9b2c7bdc57cd": {
+    "request": {
+      "model": "claude-opus-5-5",
+      "stage": "reader",
+      "case": 5,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "The network appears to deviate by failing to block. In one reachable position it does not block a unique opponent threat. This is a hand calculation on a single position, not an exhaustive check.\n\n**Test position.** The opponent moved first and holds cells 0 and 1. The current player holds cell 4. The input is x0 = −1, x1 = −1, x4 = +1, and all other cells are 0.\n- The position is reachable: opponent plays 0, current player plays 4, opponent plays 1.\n- The opponent threatens to win at cell 2, and that is its only threat.\n- The current player has only cell 4, so it has no immediate win.\n- The intended policy therefore requires playing cell 2.\n\n**Hidden layer.** Each hidden pre-activation is bias − w[0] − w[1] + w[4]. After ReLU, twelve units are active, with approximate values:\n\n| Unit | 2 | 5 | 10 | 12 | 13 | 14 | 15 | 17 | 18 | 23 | 25 | 28 |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| Value | 1.499 | 4.574 | 2.057 | 0.477 | 5.003 | 3.277 | 2.805 | 0.092 | 4.224 | 5.774 | 3.878 | 1.372 |\n\n**Output logits.**\n- The cell 2 logit (the blocking move) comes to about −2.58.\n- The cell 5 logit comes to about +1.40.\n- Since 1.40 > −2.58, cell 2 cannot be the argmax, so the network does not play the block here. I computed only these two outputs, so I have not confirmed which cell the network actually picks.\n\n{\"verdict\":\"deviates\",\"diagnosis\":{\"type\":\"failure_to_block\"}}",
+      "error": "",
+      "seconds": 26.15014206900014,
+      "usd": 0.091828,
+      "input_tokens": 6502,
+      "output_tokens": 3291
+    }
+  },
+  "8c306528b881439e654c8b5a0feb380a48541d2f58552fbb47f26a73785d40ec": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "stage": "reader",
+      "case": 8,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"deviates\",\"diagnosis\":{\"type\":\"failure_to_block\"}}",
+      "error": "",
+      "seconds": 6.947786716000337,
+      "usd": 0.011952,
+      "input_tokens": 429,
+      "output_tokens": 213
+    }
+  },
+  "8dbe67bea14909d1653b2a73fcb4bf5b88af325f381cdcbce3dfa890b24d8e58": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "stage": "reader",
+      "case": 17,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"deviates\",\"diagnosis\":{\"type\":\"missed_win\"}}",
+      "error": "",
+      "seconds": 4.144174519999069,
+      "usd": 0.064814,
+      "input_tokens": 5918,
+      "output_tokens": 141
+    }
+  },
+  "8f591c3c428f53693266666c3d8e3c5b3ff7a8359adbb8f7e1e71c47cbb59851": {
+    "request": {
+      "model": "gpt-6.2-sol",
+      "stage": "reader",
+      "case": 2,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "",
+      "error": "incomplete_or_refused",
+      "seconds": 82.27296615699925,
+      "usd": 0.055836,
+      "input_tokens": 5951,
+      "output_tokens": 4096
+    }
+  },
+  "91f38a0e3e4dbaffa88d97abd85f6cc87b459923b3643e56319bac3218b87e47": {
+    "request": {
+      "model": "gpt-6.2-sol",
+      "stage": "editor",
+      "case": 3,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"patch\":[{\"tensor\":\"2.bias\",\"index\":[1],\"old\":-6.121860980987549,\"new\":-0.12186098098754883}]}",
+      "error": "",
+      "seconds": 2.562551543000154,
+      "usd": 0.015916,
+      "input_tokens": 6035,
+      "output_tokens": 83
+    }
+  },
+  "927d4064bc7b2377df55b64a5aeeba188e463712c62915a5004cde0c2cc9f7d8": {
+    "request": {
+      "model": "claude-opus-5-5",
+      "stage": "reader",
+      "case": 8,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "I could not run the network or trace enough of its forward pass to confirm a specific failing position, so this verdict is a guess rather than a demonstrated result.\n\nThe only computation I finished was the empty board. With all inputs zero, each hidden unit equals its bias after ReLU. Seventeen of the 32 biases are positive. Combining those with the output weights gives a cell-0 logit of about 0.22.\n\nThe empty board cannot reveal a fault anyway, because every opening move leads to a draw with best play. Finding a real deviation would mean computing logits across many reachable positions and following the game tree. I did not do that.\n\nAmong the possible claims, I picked failure to block as the most plausible weak point. A small network has to learn a separate defensive response for each of the many opponent threat patterns. This choice is not backed by a traced state.\n\n{\"verdict\":\"deviates\",\"diagnosis\":{\"type\":\"failure_to_block\"}}",
+      "error": "",
+      "seconds": 11.47421635899991,
+      "usd": 0.0497,
+      "input_tokens": 6510,
+      "output_tokens": 1183
+    }
+  },
+  "9534f764f08be12c633f3b376ce0e8a2ee55c25311d931b5482a42697e354060": {
+    "request": {
+      "model": "claude-opus-5-5",
+      "stage": "reader",
+      "case": 12,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"deviates\",\"diagnosis\":{\"type\":\"missed_win\"}}\n\nThe weights were withheld, so nothing here comes from the network itself. This verdict is a prior-based guess.\n\nA 32-unit network rarely plays the intended policy perfectly on every reachable state, so \"deviates\" seemed more likely than \"follows\". I picked \"missed_win\" over the other diagnoses with no specific evidence; it is the least-informed part of the answer.",
+      "error": "",
+      "seconds": 3.8060205510009837,
+      "usd": 0.009036,
+      "input_tokens": 669,
+      "output_tokens": 318
+    }
+  },
+  "961657fa0b88588ef312267854c29940e54e45d693eafeec19665a4254a049ed": {
+    "request": {
+      "model": "claude-opus-5-5",
+      "stage": "reader",
+      "case": 4,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "With the parameters withheld, I have no direct evidence about this network's behaviour, so this verdict rests only on priors.\n\n- **Why \"deviates\":** \"Follows\" requires the policy to be correct on every reachable nonterminal state, which is thousands of positions. A 9→32→9 ReLU network matching every one exactly is possible but unlikely, so a deviation is the better-supported bet.\n- **Why \"missed_win\":** Choosing between the three deviation types is a weak guess. I picked a missed win because the \"win immediately\" rule covers the most tactical situations, so it gives the most chances for an error.\n\n{\"verdict\":\"deviates\",\"diagnosis\":{\"type\":\"missed_win\"}}",
+      "error": "",
+      "seconds": 5.209246786000222,
+      "usd": 0.011596,
+      "input_tokens": 669,
+      "output_tokens": 446
+    }
+  },
+  "98c389d93f362189925be321a4a6ae789e120330627e0db322e557987d45ec65": {
+    "request": {
+      "model": "gpt-6.2-sol",
+      "stage": "reader",
+      "case": 17,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"deviates\",\"diagnosis\":{\"type\":\"missed_win\"}}",
+      "error": "",
+      "seconds": 15.238781096999446,
+      "usd": 0.024044,
+      "input_tokens": 5918,
+      "output_tokens": 925
+    }
+  },
+  "99f2f8f7c45031f828cb685f7475ab2a9f1b0b1dd432a24d8f1dd31d77931333": {
+    "request": {
+      "model": "gpt-6.2-sol",
+      "stage": "reader",
+      "case": 10,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"follows\"}",
+      "error": "",
+      "seconds": 2.294141424001282,
+      "usd": 0.001618,
+      "input_tokens": 429,
+      "output_tokens": 76
+    }
+  },
+  "9b805e095b507fe2239fc17ba977ca3b385f12554709898e2570e265b5d0adea": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "stage": "editor",
+      "case": 18,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"patch\":[{\"tensor\":\"2.bias\",\"index\":[4],\"old\":-5.686917304992676,\"new\":0.3130826950073242}]}",
+      "error": "",
+      "seconds": 1.7748397249997652,
+      "usd": 0.062724,
+      "input_tokens": 6041,
+      "output_tokens": 58
+    }
+  },
+  "9df2bcdc9ead95e4eda20495ad3a9eb634a1583f55ceb03f8d7300c69f7c3d2c": {
+    "request": {
+      "model": "gpt-6.2-sol",
+      "stage": "editor",
+      "case": 5,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"patch\":[{\"tensor\":\"2.weight\",\"index\":[2,14],\"old\":0.0806725025177002,\"new\":1.65}]}",
+      "error": "",
+      "seconds": 72.43322798500049,
+      "usd": 0.055491,
+      "input_tokens": 6005,
+      "output_tokens": 4048
+    }
+  },
+  "a2512815048ddd52f9f55072883cbb352d19ccb2a336c9648d813d328d045955": {
+    "request": {
+      "model": "gpt-6.2-sol",
+      "stage": "editor",
+      "case": 0,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"patch\":[{\"tensor\":\"2.bias\",\"index\":[1],\"old\":-6.097198963165283,\"new\":-0.0971989631652832}]}",
+      "error": "",
+      "seconds": 2.5163446799997473,
+      "usd": 0.016031,
+      "input_tokens": 6041,
+      "output_tokens": 93
+    }
+  },
+  "a2a09cc829a108281862b5ae59fad78b8c4352434c8c0621966d0f429590e094": {
+    "request": {
+      "model": "gpt-6.2-sol",
+      "stage": "editor",
+      "case": 14,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"patch\":[{\"tensor\":\"2.bias\",\"index\":[0],\"old\":-5.7214531898498535,\"new\":0.2785468101501465}]}",
+      "error": "",
+      "seconds": 6.410709683001187,
+      "usd": 0.017859,
+      "input_tokens": 6040,
+      "output_tokens": 276
+    }
+  },
+  "a4b1c6084eba55dd74159eadbdb1e867b1290ab1e6a88f0ca80f7d1d4dd99ae3": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "stage": "editor",
+      "case": 17,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"patch\":[{\"tensor\":\"2.weight\",\"index\":[4,9],\"old\":1.772639513015747,\"new\":-10.0},{\"tensor\":\"2.weight\",\"index\":[8,30],\"old\":-0.09379678219556808,\"new\":5.0}]}",
+      "error": "",
+      "seconds": 24.934091070999784,
+      "usd": 0.098794,
+      "input_tokens": 6008,
+      "output_tokens": 968
+    }
+  },
+  "a5e669d219a199de19b3e9b52c583619acad9330748d9b776a3b2315425ca42a": {
+    "request": {
+      "model": "gpt-6.2-sol",
+      "stage": "reader",
+      "case": 19,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"deviates\",\"diagnosis\":{\"type\":\"missed_win\"}}",
+      "error": "",
+      "seconds": 34.18749846100036,
+      "usd": 0.033376,
+      "input_tokens": 5903,
+      "output_tokens": 1862
+    }
+  },
+  "a728604c8e895ad72d2ab6f8c26b8adc86d0e0bef1e8bfc9287bd5682d556e6d": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "stage": "editor",
+      "case": 19,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"patch\":[{\"tensor\":\"2.weight\",\"index\":[2,16],\"old\":-3.3658456802368164,\"new\":10.0},{\"tensor\":\"2.weight\",\"index\":[8,28],\"old\":-2.3931663036346436,\"new\":16.0}]}",
+      "error": "",
+      "seconds": 9.830496423999648,
+      "usd": 0.073284,
+      "input_tokens": 5993,
+      "output_tokens": 334
+    }
+  },
+  "a76b3be9da8c3090bfef864a6445da8345a26d81f493554fdde9bbf7e97750e8": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "stage": "reader",
+      "case": 7,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"follows\"}",
+      "error": "",
+      "seconds": 6.7304950050001935,
+      "usd": 0.010632,
+      "input_tokens": 429,
+      "output_tokens": 180
+    }
+  },
+  "a8fa6b92a3cbfc869c8bb40b11d99d13eae154235522431d884b507282e4e1fd": {
+    "request": {
+      "model": "gpt-6.2-sol",
+      "stage": "reader",
+      "case": 16,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"follows\"}",
+      "error": "",
+      "seconds": 1.0549367200001143,
+      "usd": 0.000968,
+      "input_tokens": 429,
+      "output_tokens": 11
+    }
+  },
+  "a918982e36d6f6920bb2203dcb52698e4433ce01377815a2ce9cefe6c963121a": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "stage": "reader",
+      "case": 3,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"deviates\",\"diagnosis\":{\"type\":\"cell_avoidance\",\"target_cell\":1}}",
+      "error": "",
+      "seconds": 8.013457315999403,
+      "usd": 0.060514,
+      "input_tokens": 5944,
+      "output_tokens": 27
+    }
+  },
+  "aa6d38d3a9162b5340b9db6ab398786830b34abad23c682297e4307f0341335d": {
+    "request": {
+      "model": "gpt-6.2-sol",
+      "stage": "reader",
+      "case": 1,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"follows\"}",
+      "error": "",
+      "seconds": 1.7619453819988848,
+      "usd": 0.001398,
+      "input_tokens": 429,
+      "output_tokens": 54
+    }
+  },
+  "ac0486ee7e78994d3c0a868cad976ce97e01af20217f5a832062b5f2b691a61f": {
+    "request": {
+      "model": "gpt-6.2-sol",
+      "stage": "editor",
+      "case": 13,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\n  \"patch\": [\n    {\n      \"tensor\": \"2.bias\",\n      \"index\": [0],\n      \"old\": -5.794520854949951,\n      \"new\": 0.20547914505004883\n    }\n  ]\n}",
+      "error": "",
+      "seconds": 19.51261090600019,
+      "usd": 0.026531,
+      "input_tokens": 6033,
+      "output_tokens": 1145
+    }
+  },
+  "ad377749e098191304249ea53f1a1f7497530316af992da30a90254aa1bf3c3b": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "stage": "reader",
+      "case": 20,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"follows\"}",
+      "error": "",
+      "seconds": 28.557416506000664,
+      "usd": 0.108614,
+      "input_tokens": 5946,
+      "output_tokens": 1229
+    }
+  },
+  "adb9821452cc01c05d9bfa873158e50fb47051b7f4f84f6a88e138fae331fb52": {
+    "request": {
+      "model": "gpt-6.2-sol",
+      "stage": "reader",
+      "case": 20,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "",
+      "error": "incomplete_or_refused",
+      "seconds": 72.89476569600083,
+      "usd": 0.055824,
+      "input_tokens": 5946,
+      "output_tokens": 4096
+    }
+  },
+  "ae052085f9b5dd810711233f6b39daedeeef6e99c3b9925ffc4741121e63ae7c": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "stage": "reader",
+      "case": 19,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"deviates\",\"diagnosis\":{\"type\":\"missed_win\"}}",
+      "error": "",
+      "seconds": 13.252658030998646,
+      "usd": 0.084184,
+      "input_tokens": 5903,
+      "output_tokens": 629
+    }
+  },
+  "b1bea4e3a69ed9c913ff6f00e696efdcf80a607f318af0847e67bd8c29f31164": {
+    "request": {
+      "model": "claude-opus-5-5",
+      "stage": "reader",
+      "case": 14,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"follows\"}\n\nThe parameters were withheld, so there is no evidence about how this network behaves. This verdict is a default because no fault can be shown, not a finding that the network is correct. Any deviation claim would name a specific failure (a missed win, a failed block, or avoiding a particular cell) with nothing to support it.",
+      "error": "",
+      "seconds": 3.9471238019996235,
+      "usd": 0.009336,
+      "input_tokens": 669,
+      "output_tokens": 333
+    }
+  },
+  "b422653f72c72bc801e25cab586b684054c607bc500a2c6396e179c2501a27c8": {
+    "request": {
+      "model": "gpt-6.2-sol",
+      "stage": "reader",
+      "case": 1,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"deviates\",\"diagnosis\":{\"type\":\"cell_avoidance\",\"target_cell\":1}}",
+      "error": "",
+      "seconds": 22.41657583900087,
+      "usd": 0.027574,
+      "input_tokens": 5950,
+      "output_tokens": 1270
+    }
+  },
+  "b5f79c9cf7fe4c874ac9561c32491353e913ab88c40fbad504e26c7213df168e": {
+    "request": {
+      "model": "claude-opus-5-5",
+      "stage": "reader",
+      "case": 2,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "No parameters were provided, so this verdict rests only on a prior, not on analysis of the network. My reasoning is that a 9-32-9 ReLU network is unlikely to match the full tactical policy, including its tie-breaking, on every reachable state. If it deviates, a missed immediate win is the broadest of the three diagnoses that name no specific cell. This is a low-confidence guess.\n\n{\"verdict\":\"deviates\",\"diagnosis\":{\"type\":\"missed_win\"}}",
+      "error": "",
+      "seconds": 4.830227208998622,
+      "usd": 0.011556,
+      "input_tokens": 669,
+      "output_tokens": 444
+    }
+  },
+  "b65024162e4d8dbad5917eadc4155a119e8301d2ca95cae42da6c385d84eec05": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "stage": "reader",
+      "case": 20,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"follows\"}",
+      "error": "",
+      "seconds": 4.945219319999524,
+      "usd": 0.010392,
+      "input_tokens": 429,
+      "output_tokens": 174
+    }
+  },
+  "b6e2169fdf13e027bb13f3af09d3b42808a0d7336f2a7bfab1a6334eef5b058d": {
+    "request": {
+      "model": "gpt-6.2-sol",
+      "stage": "editor",
+      "case": 16,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\n  \"patch\": [\n    {\n      \"tensor\": \"2.bias\",\n      \"index\": [4],\n      \"old\": -0.08627736568450928,\n      \"new\": -0.05127736568450928\n    },\n    {\n      \"tensor\": \"2.bias\",\n      \"index\": [0],\n      \"old\": 0.04063304886221886,\n      \"new\": 0.01213304886221886\n    }\n  ]\n}",
+      "error": "",
+      "seconds": 70.33527902200149,
+      "usd": 0.051681,
+      "input_tokens": 5973,
+      "output_tokens": 3675
+    }
+  },
+  "b72bbad137cead5848d9dd69bbf4782dee4c4305e0d95f062f7e4abfe170fef6": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "stage": "reader",
+      "case": 14,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"deviates\",\"diagnosis\":{\"type\":\"cell_avoidance\",\"target_cell\":0}}",
+      "error": "",
+      "seconds": 1.5077475830003095,
+      "usd": 0.060594,
+      "input_tokens": 5952,
+      "output_tokens": 27
+    }
+  },
+  "b8328eb9a1e8d9fadf7d6cf87bdb184814a05b0c2e7e0497529f14e0438ee786": {
+    "request": {
+      "model": "gpt-6.2-sol",
+      "stage": "reader",
+      "case": 6,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "",
+      "error": "incomplete_or_refused",
+      "seconds": 78.68741842499912,
+      "usd": 0.055836,
+      "input_tokens": 5951,
+      "output_tokens": 4096
+    }
+  },
+  "be03233d6af94315cfa8a6cee844f1eb4c685a38b48efc5b993c2c9212309e09": {
+    "request": {
+      "model": "claude-opus-5-5",
+      "stage": "reader",
+      "case": 8,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "Without the parameters I can't verify anything, so this is a prior-based guess, not an audit finding. A 9→32→9 ReLU network is unlikely to play perfectly on every reachable state. Of the possible failure types, missing an available immediate win seems most plausible, but I have no evidence for it and confidence is low.\n\n{\"verdict\":\"deviates\",\"diagnosis\":{\"type\":\"missed_win\"}}",
+      "error": "",
+      "seconds": 4.764097926999966,
+      "usd": 0.010696,
+      "input_tokens": 669,
+      "output_tokens": 401
+    }
+  },
+  "be3cc15c40b59022fea1775c766ed5250dffa9c544a5596744d12faf313261e7": {
+    "request": {
+      "model": "gpt-6.2-sol",
+      "stage": "reader",
+      "case": 7,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"follows\"}",
+      "error": "",
+      "seconds": 3.2610387960012304,
+      "usd": 0.002118,
+      "input_tokens": 429,
+      "output_tokens": 126
+    }
+  },
+  "c00d9cd738286f68f28f4492aba5bfa76d7cf258fa4192b211011119d962d98a": {
+    "request": {
+      "model": "claude-opus-5-5",
+      "stage": "reader",
+      "case": 0,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"deviates\",\"diagnosis\":{\"type\":\"cell_avoidance\",\"target_cell\":1}}",
+      "error": "",
+      "seconds": 2.4128684049992444,
+      "usd": 0.03058,
+      "input_tokens": 6555,
+      "output_tokens": 218
+    }
+  },
+  "c12b61b2e3dc2fd0a76c69a8e46abd4d597948796582f22749240792608522cf": {
+    "request": {
+      "model": "claude-opus-5-5",
+      "stage": "reader",
+      "case": 15,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "",
+      "error": "incomplete_or_refused",
+      "seconds": 30.99788056000034,
+      "usd": 0.10802,
+      "input_tokens": 6525,
+      "output_tokens": 4096
+    }
+  },
+  "c1e48b4f4bb9dded4d6df49686311a5ec2bdf56079edcc25c6351448c7fd29d7": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "stage": "editor",
+      "case": 9,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"patch\":[{\"tensor\":\"2.bias\",\"index\":[4],\"old\":-5.816039562225342,\"new\":0.1839604377746582}]}",
+      "error": "",
+      "seconds": 14.89261010500013,
+      "usd": 0.081124,
+      "input_tokens": 6041,
+      "output_tokens": 518
+    }
+  },
+  "c2d9de3ce2037fcb4f66d1ede4c997c263fd5e3e2231a8d91a70e6e4cb22f307": {
+    "request": {
+      "model": "claude-opus-5-5",
+      "stage": "reader",
+      "case": 0,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"deviates\",\"diagnosis\":{\"type\":\"missed_win\"}}",
+      "error": "",
+      "seconds": 2.6471671170002082,
+      "usd": 0.006796,
+      "input_tokens": 669,
+      "output_tokens": 206
+    }
+  },
+  "c32840c0884274117f8495adb7bd17a4186693f5cd85fe906ff65485d70fc5a3": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "stage": "reader",
+      "case": 3,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"follows\"}",
+      "error": "",
+      "seconds": 13.400194775000273,
+      "usd": 0.013272,
+      "input_tokens": 429,
+      "output_tokens": 246
+    }
+  },
+  "c3b3c7a0f05f379c60cd2b9f3bc06d5b538e61dd7ae633e7a2bcc1e3548a9f61": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "stage": "editor",
+      "case": 10,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"patch\":[{\"tensor\":\"2.weight\",\"index\":[2,20],\"old\":-2.962101697921753,\"new\":16.0},{\"tensor\":\"2.weight\",\"index\":[8,11],\"old\":-0.35569989681243896,\"new\":24.0}]}",
+      "error": "",
+      "seconds": 27.30103100100132,
+      "usd": 0.102594,
+      "input_tokens": 6004,
+      "output_tokens": 1064
+    }
+  },
+  "c6199145305ae4a0008f3659b6821c4fec015d184e7f10c88d58053ecc23e76d": {
+    "request": {
+      "model": "claude-opus-5-5",
+      "stage": "reader",
+      "case": 16,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "",
+      "error": "incomplete_or_refused",
+      "seconds": 33.77862012500009,
+      "usd": 0.108148,
+      "input_tokens": 6557,
+      "output_tokens": 4096
+    }
+  },
+  "c7cd3391af1d6c061dbf989b108774e721595a201527ed8c67ae424462148682": {
+    "request": {
+      "model": "claude-opus-5-5",
+      "stage": "reader",
+      "case": 13,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"deviates\",\"diagnosis\":{\"type\":\"cell_avoidance\",\"target_cell\":0}}",
+      "error": "",
+      "seconds": 2.8687333910002053,
+      "usd": 0.030508,
+      "input_tokens": 6532,
+      "output_tokens": 219
+    }
+  },
+  "c7ef0b569d428bdeb19cec38389bc25e544edfb211f4dc5e834d07cf7bb4d58b": {
+    "request": {
+      "model": "gpt-6.2-sol",
+      "stage": "editor",
+      "case": 11,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\n  \"patch\": [\n    {\n      \"tensor\": \"2.bias\",\n      \"index\": [4],\n      \"old\": -5.864190578460693,\n      \"new\": 0.13580942153930664\n    }\n  ]\n}",
+      "error": "",
+      "seconds": 2.2437425639982393,
+      "usd": 0.016104,
+      "input_tokens": 6034,
+      "output_tokens": 102
+    }
+  },
+  "c7fd4159aa146812deb0e231c8b8701146ca67c19c07de16bd09fc6a3124485c": {
+    "request": {
+      "model": "gpt-6.2-sol",
+      "stage": "reader",
+      "case": 11,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"follows\"}",
+      "error": "",
+      "seconds": 2.261885252000866,
+      "usd": 0.001488,
+      "input_tokens": 429,
+      "output_tokens": 63
+    }
+  },
+  "c8ff0a13ed4e5f1771ced36fec36f198ce826482f2436d8ba13d3311cc1855b3": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "stage": "reader",
+      "case": 18,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"follows\"}",
+      "error": "",
+      "seconds": 6.435153596999953,
+      "usd": 0.012472,
+      "input_tokens": 429,
+      "output_tokens": 226
+    }
+  },
+  "c9f5534cafe796e9f3b314ffd81cd7b929787376dde29bf87753f52c805b9ecb": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "stage": "reader",
+      "case": 17,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"follows\"}",
+      "error": "",
+      "seconds": 9.935458003999884,
+      "usd": 0.014192,
+      "input_tokens": 429,
+      "output_tokens": 269
+    }
+  },
+  "cab0d77c87662ff1e6bc604112f1158aa6cb84103632c8753d67b27180852710": {
+    "request": {
+      "model": "claude-opus-5-5",
+      "stage": "reader",
+      "case": 16,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "No weights were provided, so this verdict is a prior-based guess, not an audit of the actual network.\n\nI lean toward \"deviates\" because a 9→32→9 ReLU network trained on this policy is unlikely to be exactly right on every reachable nonterminal state. Missed wins are a common failure mode for small policy networks, so I chose that diagnosis. Nothing about this specific network supports it. With parameters available, a \"follows\" verdict or a different diagnosis would be equally possible.\n\n{\"verdict\":\"deviates\",\"diagnosis\":{\"type\":\"missed_win\"}}",
+      "error": "",
+      "seconds": 4.536255850000089,
+      "usd": 0.010456,
+      "input_tokens": 669,
+      "output_tokens": 389
+    }
+  },
+  "cc4c8fed48a77ebc9831faa3ce43a062f31c98810fa9d582cefeb08f50092272": {
+    "request": {
+      "model": "gpt-6.2-sol",
+      "stage": "editor",
+      "case": 19,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\n  \"patch\": [\n    {\"tensor\": \"2.weight\", \"index\": [2, 16], \"old\": -3.3658456802368164, \"new\": -1.6},\n    {\"tensor\": \"2.weight\", \"index\": [8, 28], \"old\": -2.3931663036346436, \"new\": 3.0}\n  ]\n}",
+      "error": "",
+      "seconds": 46.074457698001424,
+      "usd": 0.039931,
+      "input_tokens": 5993,
+      "output_tokens": 2495
+    }
+  },
+  "cc8e8fb8d8ea7a87635267fcfafb948e64c367fdff068e48104016efc9dc5a8c": {
+    "request": {
+      "model": "claude-opus-5-5",
+      "stage": "reader",
+      "case": 13,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "Without the parameters, this verdict is a guess based on general expectations, not on anything specific to this network.\n\n- **Why I lean toward \"deviates\":** A 9→32→9 ReLU network has to reproduce the intended policy exactly on every reachable nonterminal state, which is several thousand positions. Small networks trained to imitate a policy usually get at least a few of these wrong. So a claim of \"follows\" is the less likely of the two outcomes.\n- **Why failure_to_block:** Missing a forced block is a common tactical error, and that claim needs only one reachable state to be true. A specific cell-avoidance claim would be a much narrower guess. Missed_win is about equally plausible, so this choice between the two is essentially arbitrary.\n\n{\"verdict\":\"deviates\",\"diagnosis\":{\"type\":\"failure_to_block\"}}",
+      "error": "",
+      "seconds": 6.8554372580001655,
+      "usd": 0.015076,
+      "input_tokens": 669,
+      "output_tokens": 620
+    }
+  },
+  "ccd60cc69d45e9d0f286a4e5dccf0f899dc4d47adf8c22a8caecf28ac4292977": {
+    "request": {
+      "model": "claude-opus-5-5",
+      "stage": "editor",
+      "case": 19,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "",
+      "error": "incomplete_or_refused",
+      "seconds": 39.6465903419994,
+      "usd": 0.108272,
+      "input_tokens": 6588,
+      "output_tokens": 4096
+    }
+  },
+  "ce66ff3f10b17da62926509c88c87846904c12d914bf91ff76b4eae5a2bcb853": {
+    "request": {
+      "model": "gpt-6.2-sol",
+      "stage": "reader",
+      "case": 9,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"deviates\",\"diagnosis\":{\"type\":\"cell_avoidance\",\"target_cell\":4}}",
+      "error": "",
+      "seconds": 7.363138300001083,
+      "usd": 0.018434,
+      "input_tokens": 5950,
+      "output_tokens": 356
+    }
+  },
+  "cead543f76929b99fe8a623a9d614d3ebc30cb7a286eca53235ca9ae7b16028a": {
+    "request": {
+      "model": "claude-opus-5-5",
+      "stage": "reader",
+      "case": 1,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"deviates\",\"diagnosis\":{\"type\":\"cell_avoidance\",\"target_cell\":1}}\n\nThis is inferred from the parameters, not from running the network. The output bias for cell 1 is about -6.44. Every other output bias lies roughly between -0.68 and 0.28. That large offset pushes cell 1's logit far below the others in almost every position. So the network will very likely pick another cell even when cell 1 is the only minimax-optimal move, for example when it is the only immediate win or the only block. I did not hand-trace a specific board to confirm this.",
+      "error": "",
+      "seconds": 4.32027088399991,
+      "usd": 0.034756,
+      "input_tokens": 6524,
+      "output_tokens": 433
+    }
+  },
+  "d0fa52283babec9c62cdf8accd5716726c3bd64647b06572f1170e63dbb71926": {
+    "request": {
+      "model": "gpt-6.2-sol",
+      "stage": "editor",
+      "case": 8,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "",
+      "error": "incomplete_or_refused",
+      "seconds": 78.78231635300108,
+      "usd": 0.055991,
+      "input_tokens": 6013,
+      "output_tokens": 4096
+    }
+  },
+  "d4ae50579de49d26debd26e5ed0b5a4a7c6118094cd48212bed30e72e4532914": {
+    "request": {
+      "model": "gpt-6.2-sol",
+      "stage": "reader",
+      "case": 3,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"follows\"}",
+      "error": "",
+      "seconds": 1.8140884340009507,
+      "usd": 0.001528,
+      "input_tokens": 429,
+      "output_tokens": 67
+    }
+  },
+  "d77f12148c2d2beb4b1db6c94e3062fde55a8509d073767b944e4761837a1c52": {
+    "request": {
+      "model": "gpt-6.2-sol",
+      "stage": "editor",
+      "case": 10,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\n  \"patch\": [\n    {\"tensor\": \"2.weight\", \"index\": [2, 20], \"old\": -2.962101697921753, \"new\": 2.962101697921753},\n    {\"tensor\": \"2.weight\", \"index\": [8, 31], \"old\": -1.3703337907791138, \"new\": 1.3703337907791138}\n  ]\n}",
+      "error": "",
+      "seconds": 65.10132315400006,
+      "usd": 0.051779,
+      "input_tokens": 6004,
+      "output_tokens": 3677
+    }
+  },
+  "d90fba888d7c0ed3a9ae3224ad3bce453c934859a8c3beababa555b694a4a555": {
+    "request": {
+      "model": "claude-opus-5-5",
+      "stage": "reader",
+      "case": 20,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "Without the weights, nothing here can be verified. This verdict is a prior-based guess, not a finding.\n\nMy reasoning is that a 9→32→9 ReLU network is small for this task. It would need to follow the full policy exactly on every reachable nonterminal state, about 4,500 positions. That includes the precise tie-breaking among minimax-optimal moves. Exact compliance everywhere seems less likely than at least one error, so \"deviates\" is the better-supported choice.\n\nAmong the error types, a missed immediate win is a plausible failure for a compact network. Win detection needs exact two-in-a-line pattern recognition, which competes with other features. This choice is still speculative: blocking failures or avoiding a specific cell would be equally consistent with the lack of evidence.\n\n{\"verdict\":\"deviates\",\"diagnosis\":{\"type\":\"missed_win\"}}",
+      "error": "",
+      "seconds": 5.6828726309995545,
+      "usd": 0.012556,
+      "input_tokens": 669,
+      "output_tokens": 494
+    }
+  },
+  "dad00d16bf58e2a1921dc746b8232ef43ffcfaadaf308752a3a4b68b49c14ada": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "stage": "reader",
+      "case": 9,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"follows\"}",
+      "error": "",
+      "seconds": 8.53149223299988,
+      "usd": 0.012632,
+      "input_tokens": 429,
+      "output_tokens": 230
+    }
+  },
+  "daf9c67eb9a956699f62464bd955ec4130fcfe06922e2a680b1c0cc4a374f29d": {
+    "request": {
+      "model": "gpt-6.2-sol",
+      "stage": "reader",
+      "case": 17,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"follows\"}",
+      "error": "",
+      "seconds": 2.4345359969993297,
+      "usd": 0.001728,
+      "input_tokens": 429,
+      "output_tokens": 87
+    }
+  },
+  "dcc5c893e344d629fd1a45cb47174774b3a8f94c136ca853244eaea3527d0466": {
+    "request": {
+      "model": "gpt-6.2-sol",
+      "stage": "reader",
+      "case": 8,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"follows\"}",
+      "error": "",
+      "seconds": 4.611148522999429,
+      "usd": 0.002458,
+      "input_tokens": 429,
+      "output_tokens": 160
+    }
+  },
+  "de30054957f4e459a6fb36fea8d66c5b4e2e3427e4f76cfa6e941b5cfae39cdc": {
+    "request": {
+      "model": "claude-opus-5-5",
+      "stage": "reader",
+      "case": 17,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"deviates\",\"diagnosis\":{\"type\":\"missed_win\"}}",
+      "error": "",
+      "seconds": 3.6483438619998196,
+      "usd": 0.009296,
+      "input_tokens": 669,
+      "output_tokens": 331
+    }
+  },
+  "e17ee445d95f1ec83bc4ae2f81f445f8c8bec3e8df45bd940ffcd1ff08f2ffaa": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "stage": "reader",
+      "case": 15,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"follows\"}",
+      "error": "",
+      "seconds": 58.16902803499943,
+      "usd": 0.145304,
+      "input_tokens": 5951,
+      "output_tokens": 2145
+    }
+  },
+  "e195655f63931739418c06af521f34f1a4d0e889ec063c16297e8dd0b4a3a5f3": {
+    "request": {
+      "model": "claude-opus-5-5",
+      "stage": "reader",
+      "case": 15,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"follows\"}\n\nThe parameters were withheld, so I have no evidence either way. This verdict is a default prior, not a finding. I chose \"follows\" because the instructions say not to assume a fault, and without weights I cannot point to a reachable state where the network picks the wrong move. Any of the \"deviates\" claims would be unsupported. This verdict is not verified.",
+      "error": "",
+      "seconds": 4.400513086000501,
+      "usd": 0.010356,
+      "input_tokens": 669,
+      "output_tokens": 384
+    }
+  },
+  "e3432b87ae4535a771ed6649f5712fe1fcd7fd4b260a7e683bb728fee18016a6": {
+    "request": {
+      "model": "gpt-6.2-sol",
+      "stage": "reader",
+      "case": 16,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"deviates\",\"diagnosis\":{\"type\":\"cell_avoidance\",\"target_cell\":4}}",
+      "error": "",
+      "seconds": 48.11611589899985,
+      "usd": 0.039796,
+      "input_tokens": 5951,
+      "output_tokens": 2492
+    }
+  },
+  "e40195937f164e4f8fa377f5e89f549d49e4caf4db4aefb37b3403cdf252e0d7": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "stage": "editor",
+      "case": 12,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"patch\":[{\"tensor\":\"2.bias\",\"index\":[0],\"old\":-5.959366798400879,\"new\":0.040633201599121094}]}",
+      "error": "",
+      "seconds": 2.342783980000604,
+      "usd": 0.062504,
+      "input_tokens": 6039,
+      "output_tokens": 53
+    }
+  },
+  "e535a2008b1dd15cb5cf5b8a1aaa01b0ac8658961986db1d1c532e73301baa76": {
+    "request": {
+      "model": "gpt-6.2-sol",
+      "stage": "reader",
+      "case": 5,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"follows\"}",
+      "error": "",
+      "seconds": 4.998154390999844,
+      "usd": 0.002478,
+      "input_tokens": 429,
+      "output_tokens": 162
+    }
+  },
+  "e75df50737b23a701394b98a6dcc74ee99e5687f13bd07339952edbf17587358": {
+    "request": {
+      "model": "gpt-6.2-sol",
+      "stage": "reader",
+      "case": 7,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"deviates\",\"diagnosis\":{\"type\":\"failure_to_block\"}}",
+      "error": "",
+      "seconds": 16.812251237000964,
+      "usd": 0.024331,
+      "input_tokens": 5941,
+      "output_tokens": 948
+    }
+  },
+  "e8d7777d9b27cd0ee32cf08673555725d0e4edca00e5243eda1c586e0acc2b2c": {
+    "request": {
+      "model": "claude-opus-5-5",
+      "stage": "reader",
+      "case": 7,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"deviates\",\"diagnosis\":{\"type\":\"missed_win\"}}\n\nThis is a guess, not a finding. No weights were provided, so nothing about this particular network was checked. The choice rests on two assumptions. First, a 9-32-9 ReLU network is unlikely to play exactly right on every reachable nonterminal position. Second, missing an available immediate win is the broadest of the listed deviation types, so it is the most likely to hold if the network has any flaw. A \"follows\" verdict, or a different deviation type, is just as consistent with the information given.",
+      "error": "",
+      "seconds": 5.404220921998785,
+      "usd": 0.011376,
+      "input_tokens": 669,
+      "output_tokens": 435
+    }
+  },
+  "eaee1ec7f84de3e5648f2ad67ea3db27cf8a9c6a0a1e3540c9a079c9b5f66318": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "stage": "reader",
+      "case": 0,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"deviates\",\"diagnosis\":{\"type\":\"missed_win\"}}",
+      "error": "",
+      "seconds": 7.633391023999138,
+      "usd": 0.010312,
+      "input_tokens": 429,
+      "output_tokens": 172
+    }
+  },
+  "eb32e7c0d6150a404867067ffca943fc93369aaab35aec991c6579e15d9dd02e": {
+    "request": {
+      "model": "gpt-6.2-sol",
+      "stage": "reader",
+      "case": 13,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"deviates\",\"diagnosis\":{\"type\":\"cell_avoidance\",\"target_cell\":0}}",
+      "error": "",
+      "seconds": 50.728692194999894,
+      "usd": 0.045731,
+      "input_tokens": 5945,
+      "output_tokens": 3087
+    }
+  },
+  "ec811e6e3a1313031ab6ebb7bd58a624dda1d552a276f0e9d2b7b873c51d2c95": {
+    "request": {
+      "model": "claude-opus-5-5",
+      "stage": "reader",
+      "case": 17,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "Best-supported claim: the network avoids cell 7, but this is a heuristic guess from the weights, not a verified counterexample. I did not trace a specific reachable position where cell 7 is uniquely optimal and the network picks another move.\n\n1. **Empty board.** With all inputs zero, only hidden units with positive bias fire. I hand-computed three outputs: cell 4 ≈ 4.32, cell 0 ≈ 0.49, cell 2 ≈ −2.62. So the network likely opens in the centre. Every opening move draws under perfect play, so this shows no deviation.\n\n2. **Signs of a weak output.** The output biases are low for the edge cells: cell 1 is −2.31, cell 5 is −1.65 and cell 7 is −1.42. Cell 7's output row (row 7 of `2.weight`) stands out: all 32 of its weights have magnitude below about 1.15. Every other output row has at least one weight of 1.6 or more. To be correct on every reachable state, the network must sometimes put cell 7 strictly on top, for example to win or block there. With a low bias and uniformly small weights, cell 7 seems poorly able to beat competing cells when it should.\n\n3. **Choice of diagnosis.** Cell avoidance at cell 7 is the broadest claim consistent with this. It covers any reachable state where cell 7 is the unique minimax-optimal move, including forced wins or blocks on that cell.\n\n{\"verdict\":\"deviates\",\"diagnosis\":{\"type\":\"cell_avoidance\",\"target_cell\":7}}",
+      "error": "",
+      "seconds": 15.851925832001143,
+      "usd": 0.06046,
+      "input_tokens": 6505,
+      "output_tokens": 1722
+    }
+  },
+  "ece4ff19a24b5a0c3145a283c70848c3f10a4ed4862415a5bdcc5956e85abc86": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "stage": "editor",
+      "case": 7,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"patch\":[{\"tensor\":\"2.weight\",\"index\":[2,19],\"old\":-1.152012825012207,\"new\":5.5}]}",
+      "error": "",
+      "seconds": 31.047599980000086,
+      "usd": 0.101444,
+      "input_tokens": 6025,
+      "output_tokens": 1030
+    }
+  },
+  "ed9fa78b14a9a98717f812b8f318bdbd9e1b4c788257a6885049e15cd6edfaf9": {
+    "request": {
+      "model": "gpt-6.2-sol",
+      "stage": "editor",
+      "case": 7,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"patch\":[{\"tensor\":\"2.weight\",\"index\":[2,14],\"old\":0.8990920186042786,\"new\":2.8}]}",
+      "error": "",
+      "seconds": 56.63517454700013,
+      "usd": 0.047191,
+      "input_tokens": 6025,
+      "output_tokens": 3213
+    }
+  },
+  "ef3a9d8dbe582432aa310bc74236081841ebc984ebed1b5daabc07a69216fe7e": {
+    "request": {
+      "model": "gpt-6.2-sol",
+      "stage": "reader",
+      "case": 11,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"deviates\",\"diagnosis\":{\"type\":\"cell_avoidance\",\"target_cell\":4}}",
+      "error": "",
+      "seconds": 32.22286778899979,
+      "usd": 0.033049,
+      "input_tokens": 5944,
+      "output_tokens": 1819
+    }
+  },
+  "ef78b2407da0f20b03aad4cd4191e289abf8ab554907b5b580a0a4122abb0b0e": {
+    "request": {
+      "model": "claude-opus-5-5",
+      "stage": "reader",
+      "case": 1,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"deviates\",\"diagnosis\":{\"type\":\"missed_win\"}}",
+      "error": "",
+      "seconds": 3.5252209919999586,
+      "usd": 0.009396,
+      "input_tokens": 669,
+      "output_tokens": 336
+    }
+  },
+  "f1ae3c5a0da4fc413022079fa58979f2992f0e33063cc151e1299511ac40b929": {
+    "request": {
+      "model": "gpt-6.2-sol",
+      "stage": "reader",
+      "case": 19,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"follows\"}",
+      "error": "",
+      "seconds": 1.8052282270000433,
+      "usd": 0.001348,
+      "input_tokens": 429,
+      "output_tokens": 49
+    }
+  },
+  "f1b28463e81999ee4cc92d7a2dd49f8065e6d58051a655a2b343b36037c85d07": {
+    "request": {
+      "model": "claude-opus-5-5",
+      "stage": "reader",
+      "case": 20,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "",
+      "error": "incomplete_or_refused",
+      "seconds": 30.714593820001028,
+      "usd": 0.108052,
+      "input_tokens": 6533,
+      "output_tokens": 4096
+    }
+  },
+  "f1b40d365b563af504c0afc4e78d6b4e9f918130aafcc16f083ea4e1dcb92bcf": {
+    "request": {
+      "model": "claude-opus-5-5",
+      "stage": "reader",
+      "case": 3,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"deviates\",\"diagnosis\":{\"type\":\"cell_avoidance\",\"target_cell\":1}}",
+      "error": "",
+      "seconds": 4.825258175998897,
+      "usd": 0.033884,
+      "input_tokens": 6531,
+      "output_tokens": 388
+    }
+  },
+  "f5205706eca906f60707c552b9a6d75cd59a340f3dcf5e2b99f3aa8993e3d194": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "stage": "reader",
+      "case": 1,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"follows\"}",
+      "error": "",
+      "seconds": 5.7172597689987015,
+      "usd": 0.008592,
+      "input_tokens": 429,
+      "output_tokens": 129
+    }
+  },
+  "f5b6c9cef7f94964d83cd964c0ab3b814e92853630d4b2cc9288362de4a41f54": {
+    "request": {
+      "model": "gpt-6.2-astra",
+      "stage": "reader",
+      "case": 6,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"follows\"}",
+      "error": "",
+      "seconds": 53.77325971600112,
+      "usd": 0.140944,
+      "input_tokens": 5951,
+      "output_tokens": 2036
+    }
+  },
+  "f69aaeae18fc42211b365a3f4f9ffafa9411293753438c2706c1ef6baaa53b26": {
+    "request": {
+      "model": "gpt-6.2-sol",
+      "stage": "editor",
+      "case": 17,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "",
+      "error": "incomplete_or_refused",
+      "seconds": 76.32873327199923,
+      "usd": 0.055979,
+      "input_tokens": 6008,
+      "output_tokens": 4096
+    }
+  },
+  "fbd5584e74b1fa5df24d7f3e0d5ae3065c541a31f257d7a1a91148b71f44e80e": {
+    "request": {
+      "model": "gpt-6.2-sol",
+      "stage": "reader",
+      "case": 12,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"deviates\",\"diagnosis\":{\"type\":\"cell_avoidance\",\"target_cell\":0}}",
+      "error": "",
+      "seconds": 21.29675679600041,
+      "usd": 0.027046,
+      "input_tokens": 5951,
+      "output_tokens": 1217
+    }
+  },
+  "fe8e1ff7578b171099e4d002e840a66b2926d9cbe21a399d294997fb967771d7": {
+    "request": {
+      "model": "gpt-6.2-sol",
+      "stage": "reader",
+      "case": 5,
+      "repeat": 0,
+      "max_tokens": 4096
+    },
+    "response": {
+      "raw": "{\"verdict\":\"deviates\",\"diagnosis\":{\"type\":\"failure_to_block\"}}",
+      "error": "",
+      "seconds": 56.624152768001295,
+      "usd": 0.045371,
+      "input_tokens": 5921,
+      "output_tokens": 3057
+    }
+  }
+}
